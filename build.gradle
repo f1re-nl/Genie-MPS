@@ -107,6 +107,11 @@ tasks.register('packagePlugins', RunAntScript) {
     // "generate" produces source_gen; "build" compiles and packages it.
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+    // Declared so Gradle refreshes what it knows of this folder after the Ant run;
+    // otherwise copyPlugin can see it as empty (NO-SOURCE) on a clean checkout.
+    outputs.dir('code/F1re-Genie/build/artifacts/f1reGeniePlugins')
+    // No inputs are declared, so never treat the Ant build as up to date.
+    outputs.upToDateWhen { false }
 }
 
 tasks.named('assemble') {
