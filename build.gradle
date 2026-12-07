@@ -1,0 +1,145 @@
+/*
+ * Builds the F1re-Genie MPS plugin with itemis' mps-gradle-plugin.
+ * Task flow: resolveMps, resolveMcpServer -> generate -> exportBuildScript
+ *   -> packagePlugins -> assemble -> copyPlugin
+ *   packagePlugins -> testMps -> check (MPS tests)
+ */
+
+plugins {
+    id 'base'
+    id 'de.itemis.mps.gradle.common' version '1.30.1.1.bc0f59d'
+}
+
+import de.itemis.mps.gradle.tasks.MpsGenerate
+import de.itemis.mps.gradle.RunAntScript
+import java.util.regex.Pattern
+
+ext {
+    mpsVersion = '2024.1.6'
+    // MPS-MCP-Port release; its version must start with mpsVersion.
+    mcpServerVersion = '2024.1.6.3'
+    dependenciesDir = layout.buildDirectory.dir('dependencies').get().asFile
+    mpsHomeDir = layout.buildDirectory.dir('mps').get().asFile
+    artifactsDir = layout.buildDirectory.dir('artifacts').get().asFile
+
+    // Gradle only generates the build solution; the Ant script it produces
+    // generates and compiles everything else in the right language order.
+    languageModules = [
+    ]
+    solutionModules = [
+    'io.f1re.genie.build',
+    ]
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://artifacts.itemis.cloud/repository/maven-mps/' }
+    // jdom for the Ant <generate> task (not bundled with the MPS artifact).
+    maven { url = 'https://cache-redirector.jetbrains.com/intellij-dependencies' }
+    // GitHub Packages needs a read:packages token: gpr.key in
+    // ~/.gradle/gradle.properties, or GITHUB_TOKEN. GitHub checks only the
+    // token, so the user name (gpr.user or GITHUB_ACTOR) is optional.
+    maven {
+        name = 'MpsMcpPort'
+        url = 'https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port'
+        credentials {
+            username = findProperty('gpr.user') ?: System.getenv('GITHUB_ACTOR') ?: 'token'
+            password = findProperty('gpr.key') ?: System.getenv('GITHUB_TOKEN')
+        }
+        content { includeGroup 'io.f1re.ai.mps' }
+    }
+}
+
+configurations {
+    mpsDist
+    mcpServer
+    jdomForAnt
+}
+
+dependencies {
+    mpsDist "com.jetbrains:mps:$mpsVersion"
+    jdomForAnt "org.jetbrains.intellij.deps:jdom:2.0.6"
+    mcpServer "io.f1re.ai.mps:mcp-server:$mcpServerVersion@zip"
+}
+
+tasks.register('resolveMcpServer', Sync) {
+    description = 'Downloads the MPS-MCP-Port plugin zip and unpacks it as the MpsMcpBackport project library'
+    from { configurations.mcpServer.collect { zipTree(it) } }
+    into "$dependenciesDir/MpsMcpBackport"
+    // The zip has its own MpsMcpBackport/ root; strip it so Sync can own just that folder.
+    eachFile { it.path = it.path.replaceFirst('^MpsMcpBackport/', '') }
+    includeEmptyDirs = false
+}
+
+tasks.register('resolveMps', Copy) {
+    description = 'Downloads and unpacks the MPS distribution'
+    from { configurations.mpsDist.collect { zipTree(it) } }
+    into mpsHomeDir
+}
+
+// MpsGenerate matches modules by regex, so anchor each name.
+def moduleNamePattern = (languageModules + solutionModules)
+    .collect { String name -> "^" + Pattern.quote(name) + "\$" }
+
+tasks.register('generate', MpsGenerate) {
+    dependsOn resolveMps, resolveMcpServer
+    description = 'Generates code for all project models'
+    mpsHome = mpsHomeDir
+    projectLocation = file('./code/F1re-Genie/')
+    if (moduleNamePattern) {
+        modules = moduleNamePattern
+    }
+}
+
+tasks.register('exportBuildScript', Copy) {
+    dependsOn generate
+    description = 'Copies the generated f1reGeniePlugins Ant build script into the MPS project root'
+    // The script expects code/F1re-Genie as its basedir.
+    from 'code/F1re-Genie/solutions/io.f1re.genie.build/source_gen/io/f1re/genie/build/f1reGeniePlugins.xml'
+    into 'code/F1re-Genie'
+    rename { 'build.xml' }
+}
+
+tasks.register('packagePlugins', RunAntScript) {
+    dependsOn exportBuildScript
+    description = 'Runs the exported Ant script to generate, compile and package the plugin'
+    script = file('code/F1re-Genie/build.xml')
+    // "generate" produces source_gen; "build" compiles and packages it.
+    targets = ['generate', 'build']
+    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
+}
+
+tasks.named('assemble') {
+    dependsOn packagePlugins
+    description = 'Assembles the distributable artifacts for this MPS project'
+}
+
+tasks.register('testMps', RunAntScript) {
+    dependsOn packagePlugins
+    description = 'Runs the MPS tests in a headless MPS'
+    script = file('code/F1re-Genie/build.xml')
+    // Reports: code/F1re-Genie/build/tmp/f1reGeniePlugins/TEST-*.xml
+    // (copied to code/F1re-Genie/ when all tests pass).
+    targets = ['check']
+    // The forked MPS needs MPS's own jdom; jdomForAnt is too old for it.
+    scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + files("$mpsHomeDir/lib/util-8.jar")
+    // The script points JNA at lib/jna, but MPS keeps it in lib/jna/<arch>.
+    def jnaArch = System.getProperty('os.arch') in ['aarch64', 'arm64'] ? 'aarch64' : 'amd64'
+    scriptArgs = ["-Dbuild.jna.library.path=$mpsHomeDir/lib/jna/$jnaArch"]
+}
+
+tasks.named('check') {
+    dependsOn testMps
+}
+
+// The layout keeps the plugin unzipped (the MPS test runner loads it from
+// there), so the distributable zip is made here.
+tasks.register('copyPlugin', Zip) {
+    dependsOn assemble
+    description = 'Zips the built F1reGenie plugin into build/artifacts/f1reGenie.zip'
+    from('code/F1re-Genie/build/artifacts/f1reGeniePlugins/F1reGenie') { into 'F1reGenie' }
+    archiveFileName = 'f1reGenie.zip'
+    destinationDirectory = artifactsDir
+}
+
+defaultTasks 'copyPlugin'

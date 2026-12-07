@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectLibraryManager">
+    <option name="libraries">
+      <map>
+        <entry key="MpsMcpBackport">
+          <value>
+            <Library>
+              <option name="name" value="MpsMcpBackport" />
+              <option name="path" value="$PROJECT_DIR$/../../build/dependencies/MpsMcpBackport" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="MPS-Lib">
+          <value>
+            <Library>
+              <option name="name" value="MPS-Lib" />
+              <option name="path" value="${mpsHome}/lib/lib.jar" />
+            </Library>
+          </value>
+        </entry>
+        <entry key="MPS-pty4j">
+          <value>
+            <Library>
+              <option name="name" value="MPS-pty4j" />
+              <option name="path" value="${mpsHome}/lib/module-intellij.libraries.pty4j.jar" />
+            </Library>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

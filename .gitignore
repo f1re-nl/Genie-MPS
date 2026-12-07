@@ -1,0 +1,17 @@
+# Local agent settings and generated skills
+.claude/*
+.agents/*
+
+# Gradle
+.gradle
+build/
+
+# Ant build script exported by the exportBuildScript task
+code/F1re-Genie/*.xml
+
+# MPS generator output
+**/classes_gen
+**/source_gen
+**/source_gen.caches
+**/test_gen
+**/test_gen.caches

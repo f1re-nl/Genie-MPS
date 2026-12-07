@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dev-kit name="io.f1re.genie.devkit" uuid="963a4548-8d11-4fb6-9abb-5b96ba318cdc">
+  <exported-language name="c0080a47-7e37-4558-bee9-9ae18e690549(jetbrains.mps.lang.extension)" />
+  <exported-language name="a94762cb-3d59-4b9c-acde-e634c4ac8cca(io.f1re.genie.agent.knowledge)" />
+  <exported-language name="d0bb2012-f085-4b7a-81eb-1da93d10238f(io.f1re.genie.agent)" />
+  <exported-language name="7756919d-c146-4a73-8af4-93185fdaaace(io.f1re.genie.agent.control)" />
+  <exported-language name="8ece8049-94db-40c8-adfd-01fc74cac57d(io.f1re.genie.mcp.json)" />
+  <exported-language name="bea30f1b-7b48-4709-bafb-5782291a08b0(io.f1re.genie.mcp.extensions)" />
+  <exported-solutions>
+    <exported-solution>efa15875-34f2-441b-8b63-48ada5190388(io.f1re.ai.mps.mcp)</exported-solution>
+    <exported-solution>d9c9f15b-8e97-4ffa-a275-2ad9c9093942(io.f1re.ai.mps.mcp.ports)</exported-solution>
+    <exported-solution>f789fa8c-cc06-48c8-a575-1de373697d60(io.f1re.ai.mps.mcp.stubs)</exported-solution>
+    <exported-solution>5718ad6f-3bb0-4973-88f5-4e58aa09caee(io.f1re.ai.mps.mcp.utils)</exported-solution>
+    <exported-solution>c3b5a1e2-6f4d-4b8a-9e21-7d0f5a2c8e47(io.f1re.genie.agent.runtime)</exported-solution>
+    <exported-solution>d9240d28-a784-48a5-ab3b-69ecc05610cb(io.f1re.genie.mcp.tools)</exported-solution>
+  </exported-solutions>
+</dev-kit>
+

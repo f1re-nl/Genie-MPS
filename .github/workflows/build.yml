@@ -1,0 +1,63 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  packages: read
+  checks: write
+
+jobs:
+  build:
+    name: Build plugin and run MPS tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # Caches ~/.gradle, which includes the MPS distribution and MPS-MCP-Port downloads.
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Build and run MPS tests
+        env:
+          GITHUB_TOKEN: ${{ secrets.GPR_TOKEN || secrets.GITHUB_TOKEN }}
+        # xvfb gives the forked MPS a display in case a test needs AWT.
+        run: xvfb-run --auto-servernum ./gradlew copyPlugin check --stacktrace
+
+      - name: Publish test report
+        if: always()
+        uses: mikepenz/action-junit-report@v5
+        with:
+          # The Ant script writes reports here (and copies them up only when all pass).
+          report_paths: code/F1re-Genie/build/tmp/f1reGeniePlugins/TEST-*.xml
+          require_tests: true
+          fail_on_failure: true
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mps-test-results
+          path: code/F1re-Genie/build/tmp/f1reGeniePlugins/TEST-*.xml
+          if-no-files-found: ignore
+
+      - name: Upload plugin
+        uses: actions/upload-artifact@v4
+        with:
+          name: f1reGenie
+          path: build/artifacts/f1reGenie.zip
+          if-no-files-found: error
