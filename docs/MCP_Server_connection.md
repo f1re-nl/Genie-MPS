@@ -11,8 +11,8 @@ it directly over stdio — `socat` bridges the gap.
 
 | Entry | Command | Use |
 | --- | --- | --- |
-| `f1re-genie-mcp-win` | `node build/dependencies/MpsMcpBackport/scripts/mcp-bridge.js` | Windows, and anywhere `node` is available |
-| `f1re-genie-mcp-linux` | `socat - TCP:127.0.0.1:6395` | plain relay, no reconnect |
+| `genie-mps-mcp-win` | `node build/dependencies/MpsMcpBackport/scripts/mcp-bridge.js` | Windows, and anywhere `node` is available |
+| `genie-mps-mcp-linux` | `socat - TCP:127.0.0.1:6395` | plain relay, no reconnect |
 
 The Node bridge comes from the MPS-MCP-Port plugin zip, not from this repo.
 The Gradle task `resolveMcpServer` downloads that zip and unpacks it into

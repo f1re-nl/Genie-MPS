@@ -1,5 +1,5 @@
 /*
- * Builds the F1re-Genie MPS plugin with itemis' mps-gradle-plugin.
+ * Builds the Genie-MPS plugin with itemis' mps-gradle-plugin.
  * Task flow: resolveMps, resolveMcpServer -> generate -> exportBuildScript
  *   -> packagePlugins -> assemble -> copyPlugin
  *   packagePlugins -> testMps -> check (MPS tests)
@@ -85,7 +85,7 @@ tasks.register('generate', MpsGenerate) {
     dependsOn resolveMps, resolveMcpServer
     description = 'Generates code for all project models'
     mpsHome = mpsHomeDir
-    projectLocation = file('./code/F1re-Genie/')
+    projectLocation = file('./code/Genie-MPS/')
     if (moduleNamePattern) {
         modules = moduleNamePattern
     }
@@ -93,23 +93,23 @@ tasks.register('generate', MpsGenerate) {
 
 tasks.register('exportBuildScript', Copy) {
     dependsOn generate
-    description = 'Copies the generated f1reGeniePlugins Ant build script into the MPS project root'
-    // The script expects code/F1re-Genie as its basedir.
-    from 'code/F1re-Genie/solutions/io.f1re.genie.build/source_gen/io/f1re/genie/build/f1reGeniePlugins.xml'
-    into 'code/F1re-Genie'
+    description = 'Copies the generated genieMpsPlugins Ant build script into the MPS project root'
+    // The script expects code/Genie-MPS as its basedir.
+    from 'code/Genie-MPS/solutions/io.f1re.genie.build/source_gen/io/f1re/genie/build/genieMpsPlugins.xml'
+    into 'code/Genie-MPS'
     rename { 'build.xml' }
 }
 
 tasks.register('packagePlugins', RunAntScript) {
     dependsOn exportBuildScript
     description = 'Runs the exported Ant script to generate, compile and package the plugin'
-    script = file('code/F1re-Genie/build.xml')
+    script = file('code/Genie-MPS/build.xml')
     // "generate" produces source_gen; "build" compiles and packages it.
     targets = ['generate', 'build']
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + configurations.jdomForAnt
     // Declared so Gradle refreshes what it knows of this folder after the Ant run;
     // otherwise copyPlugin can see it as empty (NO-SOURCE) on a clean checkout.
-    outputs.dir('code/F1re-Genie/build/artifacts/f1reGeniePlugins')
+    outputs.dir('code/Genie-MPS/build/artifacts/genieMpsPlugins')
     // No inputs are declared, so never treat the Ant build as up to date.
     outputs.upToDateWhen { false }
 }
@@ -122,9 +122,9 @@ tasks.named('assemble') {
 tasks.register('testMps', RunAntScript) {
     dependsOn packagePlugins
     description = 'Runs the MPS tests in a headless MPS'
-    script = file('code/F1re-Genie/build.xml')
-    // Reports: code/F1re-Genie/build/tmp/f1reGeniePlugins/TEST-*.xml
-    // (copied to code/F1re-Genie/ when all tests pass).
+    script = file('code/Genie-MPS/build.xml')
+    // Reports: code/Genie-MPS/build/tmp/genieMpsPlugins/TEST-*.xml
+    // (copied to code/Genie-MPS/ when all tests pass).
     targets = ['check']
     // The forked MPS needs MPS's own jdom; jdomForAnt is too old for it.
     scriptClasspath = fileTree("$mpsHomeDir/lib/ant/lib") { include '*.jar' } + files("$mpsHomeDir/lib/util-8.jar")
@@ -141,9 +141,9 @@ tasks.named('check') {
 // there), so the distributable zip is made here.
 tasks.register('copyPlugin', Zip) {
     dependsOn assemble
-    description = 'Zips the built F1reGenie plugin into build/artifacts/f1reGenie.zip'
-    from('code/F1re-Genie/build/artifacts/f1reGeniePlugins/F1reGenie') { into 'F1reGenie' }
-    archiveFileName = 'f1reGenie.zip'
+    description = 'Zips the built GenieMps plugin into build/artifacts/genie-mps.zip'
+    from('code/Genie-MPS/build/artifacts/genieMpsPlugins/GenieMps') { into 'GenieMps' }
+    archiveFileName = 'genie-mps.zip'
     destinationDirectory = artifactsDir
 }
 

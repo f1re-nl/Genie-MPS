@@ -174,7 +174,7 @@
     </language>
   </registry>
   <node concept="1l3spW" id="5RzOk$jslpm">
-    <property role="TrG5h" value="f1reGeniePlugins" />
+    <property role="TrG5h" value="genieMpsPlugins" />
     <property role="2DA0ip" value="../.." />
     <node concept="10PD9b" id="5RzOk$jslpn" role="10PD9s" />
     <node concept="3b7kt6" id="5RzOk$jslpo" role="10PD9s" />
@@ -245,10 +245,10 @@
       <property role="2_Ic$B" value="true" />
     </node>
     <node concept="m$_wf" id="5RzOk$jsX1N" role="3989C9">
-      <property role="m$_wk" value="F1reGenie" />
+      <property role="m$_wk" value="GenieMps" />
       <node concept="3_J27D" id="5RzOk$jsX1O" role="m$_yQ">
         <node concept="3Mxwew" id="5RzOk$jsX1P" role="3MwsjC">
-          <property role="3MwjfP" value="F1re-Genie" />
+          <property role="3MwjfP" value="Genie-MPS" />
         </node>
       </node>
       <node concept="3_J27D" id="5RzOk$jsX1Q" role="m$_w8">
@@ -267,7 +267,7 @@
       </node>
       <node concept="3_J27D" id="5RzOk$jsX1U" role="m_cZH">
         <node concept="3Mxwew" id="5RzOk$jCwtj" role="3MwsjC">
-          <property role="3MwjfP" value="F1reGenie" />
+          <property role="3MwjfP" value="GenieMps" />
         </node>
       </node>
       <node concept="2iUeEo" id="5RzOk$jCwtX" role="2iVFfd">
@@ -282,7 +282,7 @@
       </node>
     </node>
     <node concept="2G$12M" id="5RzOk$jsX1M" role="3989C9">
-      <property role="TrG5h" value="F1reGenie" />
+      <property role="TrG5h" value="GenieMps" />
       <node concept="1E1JtD" id="2gAjEsN1Ai3" role="2G$12L">
         <property role="BnDLt" value="true" />
         <property role="TrG5h" value="io.f1re.genie.agent" />
@@ -1358,7 +1358,7 @@
     </node>
     <node concept="1gjT0q" id="76ObMmd15kX" role="10PD9s" />
     <node concept="2G$12M" id="76ObMmd15zv" role="3989C9">
-      <property role="TrG5h" value="F1reGenieTests" />
+      <property role="TrG5h" value="GenieMpsTests" />
       <node concept="1E1JtA" id="76ObMmd18gu" role="2G$12L">
         <property role="BnDLt" value="true" />
         <property role="TrG5h" value="io.f1re.genie.agent.tests" />

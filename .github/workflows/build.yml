@@ -43,7 +43,7 @@ jobs:
         uses: mikepenz/action-junit-report@v5
         with:
           # The Ant script writes reports here (and copies them up only when all pass).
-          report_paths: code/F1re-Genie/build/tmp/f1reGeniePlugins/TEST-*.xml
+          report_paths: code/Genie-MPS/build/tmp/genieMpsPlugins/TEST-*.xml
           require_tests: true
           fail_on_failure: true
 
@@ -52,12 +52,12 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: mps-test-results
-          path: code/F1re-Genie/build/tmp/f1reGeniePlugins/TEST-*.xml
+          path: code/Genie-MPS/build/tmp/genieMpsPlugins/TEST-*.xml
           if-no-files-found: ignore
 
       - name: Upload plugin
         uses: actions/upload-artifact@v4
         with:
-          name: f1reGenie
-          path: build/artifacts/f1reGenie.zip
+          name: genie-mps
+          path: build/artifacts/genie-mps.zip
           if-no-files-found: error

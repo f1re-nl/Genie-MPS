@@ -7,7 +7,7 @@
 build/
 
 # Ant build script exported by the exportBuildScript task
-code/F1re-Genie/*.xml
+code/Genie-MPS/*.xml
 
 # MPS generator output
 **/classes_gen

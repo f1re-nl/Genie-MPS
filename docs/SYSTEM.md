@@ -1,4 +1,4 @@
-# System Prompt: F1re Genie Agent
+# System Prompt: Genie-MPS Agent
 
 An example system prompt for an agent that edits MPS models through Genie and the MPS-MCP-Port server. Copy it into
 your MCP client's system prompt or agent instructions and adapt it to your project.
