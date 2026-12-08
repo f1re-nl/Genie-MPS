@@ -21,7 +21,7 @@
     <dependency reexport="false">f789fa8c-cc06-48c8-a575-1de373697d60(io.f1re.ai.mps.mcp.stubs)</dependency>
   </dependencies>
   <languageVersions>
-    <language slang="l:8ece8049-94db-40c8-adfd-01fc74cac57d:io.f1re.ai.mps.mcp.inlineJson" version="0" />
+    <language slang="l:8ece8049-94db-40c8-adfd-01fc74cac57d:io.f1re.genie.mcp.json" version="0" />
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
     <language slang="l:443f4c36-fcf5-4eb6-9500-8d06ed259e3e:jetbrains.mps.baseLanguage.classifiers" version="0" />
     <language slang="l:fd392034-7849-419d-9071-12563d152375:jetbrains.mps.baseLanguage.closures" version="0" />

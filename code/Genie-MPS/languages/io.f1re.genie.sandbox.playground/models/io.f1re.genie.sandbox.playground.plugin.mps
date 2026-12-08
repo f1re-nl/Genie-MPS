@@ -2,14 +2,14 @@
 <model ref="r:7205304c-9db4-4468-b468-0be526d310be(io.f1re.genie.sandbox.playground.plugin)">
   <persistence version="9" />
   <languages>
-    <use id="bea30f1b-7b48-4709-bafb-5782291a08b0" name="io.f1re.ai.mps.mcp.extensions" version="0" />
+    <use id="bea30f1b-7b48-4709-bafb-5782291a08b0" name="io.f1re.genie.mcp.extensions" version="0" />
     <use id="c7d5b9dd-a05f-4be2-bc73-f2e16994cc67" name="jetbrains.mps.baseLanguage.lightweightdsl" version="1" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
     <use id="c0080a47-7e37-4558-bee9-9ae18e690549" name="jetbrains.mps.lang.extension" version="2" />
-    <use id="7756919d-c146-4a73-8af4-93185fdaaace" name="io.f1re.ai.mps.agent.control" version="0" />
-    <use id="a94762cb-3d59-4b9c-acde-e634c4ac8cca" name="io.f1re.ai.mps.agent.knowledge" version="0" />
+    <use id="7756919d-c146-4a73-8af4-93185fdaaace" name="io.f1re.genie.agent.control" version="0" />
+    <use id="a94762cb-3d59-4b9c-acde-e634c4ac8cca" name="io.f1re.genie.agent.knowledge" version="0" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -99,11 +99,11 @@
         <reference id="6478870542308703669" name="decl" index="3tTeZr" />
       </concept>
     </language>
-    <language id="bea30f1b-7b48-4709-bafb-5782291a08b0" name="io.f1re.ai.mps.mcp.extensions">
-      <concept id="6227428170230845263" name="io.f1re.ai.mps.mcp.extensions.structure.MCPToolImplementation" flags="ig" index="1SGCIy" />
+    <language id="bea30f1b-7b48-4709-bafb-5782291a08b0" name="io.f1re.genie.mcp.extensions">
+      <concept id="6227428170230845263" name="io.f1re.genie.mcp.extensions.structure.MCPToolImplementation" flags="ig" index="1SGCIy" />
     </language>
-    <language id="7756919d-c146-4a73-8af4-93185fdaaace" name="io.f1re.ai.mps.agent.control">
-      <concept id="2063232653534878693" name="io.f1re.ai.mps.agent.control.structure.AgentControlRef" flags="ng" index="2Ajczf">
+    <language id="7756919d-c146-4a73-8af4-93185fdaaace" name="io.f1re.genie.agent.control">
+      <concept id="2063232653534878693" name="io.f1re.genie.agent.control.structure.AgentControlRef" flags="ng" index="2Ajczf">
         <reference id="2063232653534878695" name="control" index="2Ajczd" />
         <child id="2063232653534878694" name="project" index="2Ajczc" />
       </concept>
@@ -129,8 +129,8 @@
       <concept id="1227008614712" name="jetbrains.mps.baseLanguage.collections.structure.LinkedListCreator" flags="nn" index="2Jqq0_" />
       <concept id="1160612413312" name="jetbrains.mps.baseLanguage.collections.structure.AddElementOperation" flags="nn" index="TSZUe" />
     </language>
-    <language id="a94762cb-3d59-4b9c-acde-e634c4ac8cca" name="io.f1re.ai.mps.agent.knowledge">
-      <concept id="2063232653536784267" name="io.f1re.ai.mps.agent.knowledge.structure.AgentKnowledgeResourceRef" flags="ng" index="2BEvMx">
+    <language id="a94762cb-3d59-4b9c-acde-e634c4ac8cca" name="io.f1re.genie.agent.knowledge">
+      <concept id="2063232653536784267" name="io.f1re.genie.agent.knowledge.structure.AgentKnowledgeResourceRef" flags="ng" index="2BEvMx">
         <reference id="2063232653536784269" name="knowledge" index="2BEvMB" />
         <child id="2063232653536784268" name="project" index="2BEvMA" />
       </concept>

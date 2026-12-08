@@ -1247,7 +1247,7 @@
               <node concept="2OqwBi" id="5FSqsnjJfnT" role="2Oq$k0">
                 <node concept="13iPFW" id="5FSqsnjJfnW" role="2Oq$k0" />
                 <node concept="3TrEf2" id="5FSqsnjJfnX" role="2OqNvi">
-                  <ref role="3Tt5mk" to="wi3k:6WlVwXcRJhf" />
+                  <ref role="3Tt5mk" to="wi3k:6WlVwXcRJhf" resolve="node" />
                 </node>
               </node>
               <node concept="3TrcHB" id="5FSqsnjJfnY" role="2OqNvi">

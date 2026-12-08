@@ -2714,7 +2714,7 @@
                         </node>
                       </node>
                       <node concept="3Tsc0h" id="5qnLbKQTEa0" role="2OqNvi">
-                        <ref role="3TtcxE" to="tp5g:hHSL9AP" />
+                        <ref role="3TtcxE" to="tp5g:hHSL9AP" resolve="testMethods" />
                       </node>
                     </node>
                     <node concept="1uHKPH" id="5qnLbKQTEa1" role="2OqNvi" />
@@ -10375,12 +10375,12 @@
           <node concept="3cpWsn" id="AdckQIXhC3" role="3cpWs9">
             <property role="TrG5h" value="mpsProject" />
             <node concept="3uibUv" id="AdckQIXhC5" role="1tU5fm">
-              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
             </node>
             <node concept="10QFUN" id="AdckQIXhC6" role="33vP2m">
               <node concept="1jxXqW" id="AdckQIXsGB" role="10QFUP" />
               <node concept="3uibUv" id="AdckQIXhC8" role="10QFUM">
-                <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+                <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
               </node>
             </node>
           </node>
@@ -10389,7 +10389,7 @@
           <node concept="3cpWsn" id="AdckQIXhC9" role="3cpWs9">
             <property role="TrG5h" value="spec" />
             <node concept="3uibUv" id="AdckQIXhCb" role="1tU5fm">
-              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="io.modelcontextprotocol.server.McpServerFeatures.SyncToolSpecification" />
+              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
             </node>
             <node concept="2YIFZM" id="AdckQIXjMB" role="33vP2m">
               <ref role="1Pybhc" to="zeev:5nWn_qyBJa5" resolve="JetBrainsMPSInitMcpToolset" />
@@ -10426,7 +10426,7 @@
           <node concept="3cpWsn" id="AdckQIXhCj" role="3cpWs9">
             <property role="TrG5h" value="targetDir" />
             <node concept="3uibUv" id="AdckQIXhCl" role="1tU5fm">
-              <ref role="3uigEE" to="eoo2:~Path" resolve="java.nio.file.Path" />
+              <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
             </node>
             <node concept="2YIFZM" id="AdckQIXjMH" role="33vP2m">
               <ref role="1Pybhc" to="eoo2:~Files" resolve="Files" />
@@ -10444,9 +10444,9 @@
                 <node concept="3cpWsn" id="AdckQIXhEH" role="3cpWs9">
                   <property role="TrG5h" value="paths" />
                   <node concept="3uibUv" id="AdckQIXhEJ" role="1tU5fm">
-                    <ref role="3uigEE" to="33ny:~List" resolve="java.util.List" />
+                    <ref role="3uigEE" to="33ny:~List" resolve="List" />
                     <node concept="3uibUv" id="AdckQIXhEK" role="11_B2D">
-                      <ref role="3uigEE" to="eoo2:~Path" resolve="java.nio.file.Path" />
+                      <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
                     </node>
                   </node>
                   <node concept="2ShNRf" id="AdckQIXjMJ" role="33vP2m">
@@ -10464,9 +10464,9 @@
                 <node concept="3cpWsn" id="AdckQIXhEN" role="3cpWs9">
                   <property role="TrG5h" value="walk" />
                   <node concept="3uibUv" id="AdckQIXhEP" role="1tU5fm">
-                    <ref role="3uigEE" to="1ctc:~Stream" resolve="java.util.stream.Stream" />
+                    <ref role="3uigEE" to="1ctc:~Stream" resolve="Stream" />
                     <node concept="3uibUv" id="AdckQIXhEQ" role="11_B2D">
-                      <ref role="3uigEE" to="eoo2:~Path" resolve="java.nio.file.Path" />
+                      <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
                     </node>
                   </node>
                   <node concept="2YIFZM" id="AdckQIXjMQ" role="33vP2m">
@@ -10498,9 +10498,9 @@
                     <node concept="3cpWsn" id="AdckQIXhEV" role="3cpWs9">
                       <property role="TrG5h" value="it" />
                       <node concept="3uibUv" id="AdckQIXhEX" role="1tU5fm">
-                        <ref role="3uigEE" to="33ny:~Iterator" resolve="java.util.Iterator" />
+                        <ref role="3uigEE" to="33ny:~Iterator" resolve="Iterator" />
                         <node concept="3uibUv" id="AdckQIXhEY" role="11_B2D">
-                          <ref role="3uigEE" to="eoo2:~Path" resolve="java.nio.file.Path" />
+                          <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
                         </node>
                       </node>
                       <node concept="2OqwBi" id="AdckQIXk40" role="33vP2m">
@@ -10561,7 +10561,7 @@
                 <node concept="3cpWsn" id="AdckQIXhFm" role="1Duv9x">
                   <property role="TrG5h" value="p" />
                   <node concept="3uibUv" id="AdckQIXhFo" role="1tU5fm">
-                    <ref role="3uigEE" to="eoo2:~Path" resolve="java.nio.file.Path" />
+                    <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
                   </node>
                 </node>
                 <node concept="3clFbS" id="AdckQIXhFi" role="2LFqv$">
@@ -10583,7 +10583,7 @@
               <node concept="3cpWsn" id="AdckQIXhCq" role="3cpWs9">
                 <property role="TrG5h" value="arguments" />
                 <node concept="3uibUv" id="AdckQIXhCs" role="1tU5fm">
-                  <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                  <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                   <node concept="3uibUv" id="AdckQIXhCt" role="11_B2D">
                     <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                   </node>
@@ -10630,7 +10630,7 @@
               <node concept="3cpWsn" id="AdckQIXhCA" role="3cpWs9">
                 <property role="TrG5h" value="installed" />
                 <node concept="3uibUv" id="AdckQIXhCC" role="1tU5fm">
-                  <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+                  <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
                 </node>
                 <node concept="2OqwBi" id="AdckQIXkn8" role="33vP2m">
                   <node concept="2OqwBi" id="AdckQIXkaY" role="2Oq$k0">
@@ -10711,7 +10711,7 @@
               <node concept="3cpWsn" id="AdckQIXhCW" role="3cpWs9">
                 <property role="TrG5h" value="data" />
                 <node concept="3uibUv" id="AdckQIXhCY" role="1tU5fm">
-                  <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                  <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                   <node concept="3uibUv" id="AdckQIXhCZ" role="11_B2D">
                     <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                   </node>
@@ -10729,7 +10729,7 @@
                     </node>
                   </node>
                   <node concept="3uibUv" id="AdckQIXhD3" role="10QFUM">
-                    <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                    <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                     <node concept="3uibUv" id="AdckQIXhD4" role="11_B2D">
                       <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                     </node>
@@ -11018,7 +11018,7 @@
               <node concept="3cpWsn" id="AdckQIXhEc" role="3cpWs9">
                 <property role="TrG5h" value="reinstalled" />
                 <node concept="3uibUv" id="AdckQIXhEe" role="1tU5fm">
-                  <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+                  <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
                 </node>
                 <node concept="2OqwBi" id="AdckQIXkA6" role="33vP2m">
                   <node concept="2OqwBi" id="AdckQIXkkm" role="2Oq$k0">
@@ -11141,12 +11141,12 @@
           <node concept="3cpWsn" id="AdckQIXXh3" role="3cpWs9">
             <property role="TrG5h" value="mpsProject" />
             <node concept="3uibUv" id="AdckQIXXh5" role="1tU5fm">
-              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
             </node>
             <node concept="10QFUN" id="AdckQIXXh6" role="33vP2m">
               <node concept="1jxXqW" id="AdckQIY54s" role="10QFUP" />
               <node concept="3uibUv" id="AdckQIXXh8" role="10QFUM">
-                <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+                <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
               </node>
             </node>
           </node>
@@ -11155,7 +11155,7 @@
           <node concept="3cpWsn" id="AdckQIXXh9" role="3cpWs9">
             <property role="TrG5h" value="spec" />
             <node concept="3uibUv" id="AdckQIXXhb" role="1tU5fm">
-              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="io.modelcontextprotocol.server.McpServerFeatures.SyncToolSpecification" />
+              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
             </node>
             <node concept="2YIFZM" id="AdckQIXXio" role="33vP2m">
               <ref role="1Pybhc" to="zeev:5nWn_qyBJa5" resolve="JetBrainsMPSInitMcpToolset" />
@@ -11170,7 +11170,7 @@
           <node concept="3cpWsn" id="AdckQIXXhe" role="3cpWs9">
             <property role="TrG5h" value="arguments" />
             <node concept="3uibUv" id="AdckQIXXhg" role="1tU5fm">
-              <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+              <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
               <node concept="3uibUv" id="AdckQIXXhh" role="11_B2D">
                 <ref role="3uigEE" to="wyt6:~String" resolve="String" />
               </node>
@@ -11212,7 +11212,7 @@
           <node concept="3cpWsn" id="AdckQIXXhq" role="3cpWs9">
             <property role="TrG5h" value="relative" />
             <node concept="3uibUv" id="AdckQIXXhs" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
             </node>
             <node concept="2OqwBi" id="AdckQIXXAv" role="33vP2m">
               <node concept="2OqwBi" id="AdckQIXXvU" role="2Oq$k0">
@@ -11324,7 +11324,7 @@
           <node concept="3cpWsn" id="AdckQIXXhT" role="3cpWs9">
             <property role="TrG5h" value="missingDir" />
             <node concept="3uibUv" id="AdckQIXXhV" role="1tU5fm">
-              <ref role="3uigEE" to="eoo2:~Path" resolve="java.nio.file.Path" />
+              <ref role="3uigEE" to="eoo2:~Path" resolve="Path" />
             </node>
             <node concept="2YIFZM" id="AdckQIXXqb" role="33vP2m">
               <ref role="1Pybhc" to="eoo2:~Files" resolve="Files" />
@@ -11369,7 +11369,7 @@
           <node concept="3cpWsn" id="AdckQIXXi5" role="3cpWs9">
             <property role="TrG5h" value="missing" />
             <node concept="3uibUv" id="AdckQIXXi7" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
             </node>
             <node concept="2OqwBi" id="AdckQIXXDw" role="33vP2m">
               <node concept="2OqwBi" id="AdckQIXX$f" role="2Oq$k0">
@@ -11449,12 +11449,12 @@
           <node concept="3cpWsn" id="AdckQJRvOk" role="3cpWs9">
             <property role="TrG5h" value="mpsProject" />
             <node concept="3uibUv" id="AdckQJRvOm" role="1tU5fm">
-              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
             </node>
             <node concept="10QFUN" id="AdckQJRvOn" role="33vP2m">
               <node concept="1jxXqW" id="AdckQJRCXK" role="10QFUP" />
               <node concept="3uibUv" id="AdckQJRvOp" role="10QFUM">
-                <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+                <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
               </node>
             </node>
           </node>
@@ -11463,7 +11463,7 @@
           <node concept="3cpWsn" id="AdckQJRvOq" role="3cpWs9">
             <property role="TrG5h" value="createSpec" />
             <node concept="3uibUv" id="AdckQJRvOs" role="1tU5fm">
-              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="io.modelcontextprotocol.server.McpServerFeatures.SyncToolSpecification" />
+              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
             </node>
             <node concept="2YIFZM" id="AdckQJRvQT" role="33vP2m">
               <ref role="1Pybhc" to="zeev:5nWn_qyDFa_" resolve="JetBrainsMPSRunConfigurationMcpToolset" />
@@ -11478,7 +11478,7 @@
           <node concept="3cpWsn" id="AdckQJRvOv" role="3cpWs9">
             <property role="TrG5h" value="listSpec" />
             <node concept="3uibUv" id="AdckQJRvOx" role="1tU5fm">
-              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="io.modelcontextprotocol.server.McpServerFeatures.SyncToolSpecification" />
+              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
             </node>
             <node concept="2YIFZM" id="AdckQJRvQV" role="33vP2m">
               <ref role="1Pybhc" to="zeev:AdckQJ3CGh" resolve="JetBrainsMPSExecutionMcpToolset" />
@@ -11526,7 +11526,7 @@
           <node concept="3cpWsn" id="AdckQJRvOH" role="3cpWs9">
             <property role="TrG5h" value="arguments" />
             <node concept="3uibUv" id="AdckQJRvOJ" role="1tU5fm">
-              <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+              <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
               <node concept="3uibUv" id="AdckQJRvOK" role="11_B2D">
                 <ref role="3uigEE" to="wyt6:~String" resolve="String" />
               </node>
@@ -11595,7 +11595,7 @@
           <node concept="3cpWsn" id="AdckQJRvOX" role="3cpWs9">
             <property role="TrG5h" value="created" />
             <node concept="3uibUv" id="AdckQJRvOZ" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
             </node>
             <node concept="2OqwBi" id="AdckQJRwfY" role="33vP2m">
               <node concept="2OqwBi" id="AdckQJRw8b" role="2Oq$k0">
@@ -11679,7 +11679,7 @@
                 <node concept="3cpWsn" id="AdckQJRvQ$" role="3cpWs9">
                   <property role="TrG5h" value="runManager" />
                   <node concept="3uibUv" id="AdckQJRvQA" role="1tU5fm">
-                    <ref role="3uigEE" to="3v5a:~RunManager" resolve="com.intellij.execution.RunManager" />
+                    <ref role="3uigEE" to="3v5a:~RunManager" resolve="RunManager" />
                   </node>
                   <node concept="2YIFZM" id="AdckQJRvYG" role="33vP2m">
                     <ref role="1Pybhc" to="3v5a:~RunManager" resolve="RunManager" />
@@ -11699,7 +11699,7 @@
                 <node concept="3cpWsn" id="AdckQJRvQD" role="3cpWs9">
                   <property role="TrG5h" value="settings" />
                   <node concept="3uibUv" id="AdckQJRvQF" role="1tU5fm">
-                    <ref role="3uigEE" to="3v5a:~RunnerAndConfigurationSettings" resolve="com.intellij.execution.RunnerAndConfigurationSettings" />
+                    <ref role="3uigEE" to="3v5a:~RunnerAndConfigurationSettings" resolve="RunnerAndConfigurationSettings" />
                   </node>
                   <node concept="2OqwBi" id="AdckQJRw8A" role="33vP2m">
                     <node concept="37vLTw" id="AdckQJRvYI" role="2Oq$k0">
@@ -11744,7 +11744,7 @@
               <node concept="3cpWsn" id="AdckQJRvPl" role="3cpWs9">
                 <property role="TrG5h" value="listed" />
                 <node concept="3uibUv" id="AdckQJRvPn" role="1tU5fm">
-                  <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+                  <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
                 </node>
                 <node concept="2OqwBi" id="AdckQJRwiK" role="33vP2m">
                   <node concept="2OqwBi" id="AdckQJRw96" role="2Oq$k0">
@@ -11804,7 +11804,7 @@
               <node concept="3cpWsn" id="AdckQJRvP_" role="3cpWs9">
                 <property role="TrG5h" value="data" />
                 <node concept="3uibUv" id="AdckQJRvPB" role="1tU5fm">
-                  <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                  <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                   <node concept="3uibUv" id="AdckQJRvPC" role="11_B2D">
                     <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                   </node>
@@ -11822,7 +11822,7 @@
                     </node>
                   </node>
                   <node concept="3uibUv" id="AdckQJRvPG" role="10QFUM">
-                    <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                    <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                     <node concept="3uibUv" id="AdckQJRvPH" role="11_B2D">
                       <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                     </node>
@@ -11837,9 +11837,9 @@
               <node concept="3cpWsn" id="AdckQJRvPJ" role="3cpWs9">
                 <property role="TrG5h" value="configurations" />
                 <node concept="3uibUv" id="AdckQJRvPL" role="1tU5fm">
-                  <ref role="3uigEE" to="33ny:~List" resolve="java.util.List" />
+                  <ref role="3uigEE" to="33ny:~List" resolve="List" />
                   <node concept="3uibUv" id="AdckQJRvPM" role="11_B2D">
-                    <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                    <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                     <node concept="3uibUv" id="AdckQJRvPN" role="11_B2D">
                       <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                     </node>
@@ -11861,9 +11861,9 @@
                     </node>
                   </node>
                   <node concept="3uibUv" id="AdckQJRvPS" role="10QFUM">
-                    <ref role="3uigEE" to="33ny:~List" resolve="java.util.List" />
+                    <ref role="3uigEE" to="33ny:~List" resolve="List" />
                     <node concept="3uibUv" id="AdckQJRvPT" role="11_B2D">
-                      <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                      <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                       <node concept="3uibUv" id="AdckQJRvPU" role="11_B2D">
                         <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                       </node>
@@ -11879,7 +11879,7 @@
               <node concept="3cpWsn" id="AdckQJRvPW" role="3cpWs9">
                 <property role="TrG5h" value="found" />
                 <node concept="3uibUv" id="AdckQJRvPY" role="1tU5fm">
-                  <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                  <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                   <node concept="3uibUv" id="AdckQJRvPZ" role="11_B2D">
                     <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                   </node>
@@ -11897,7 +11897,7 @@
               <node concept="3cpWsn" id="AdckQJRvQf" role="1Duv9x">
                 <property role="TrG5h" value="configuration" />
                 <node concept="3uibUv" id="AdckQJRvQh" role="1tU5fm">
-                  <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+                  <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
                   <node concept="3uibUv" id="AdckQJRvQi" role="11_B2D">
                     <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                   </node>
@@ -12000,12 +12000,12 @@
           <node concept="3cpWsn" id="AdckQJR_1Y" role="3cpWs9">
             <property role="TrG5h" value="mpsProject" />
             <node concept="3uibUv" id="AdckQJR_20" role="1tU5fm">
-              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+              <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
             </node>
             <node concept="10QFUN" id="AdckQJR_21" role="33vP2m">
               <node concept="1jxXqW" id="AdckQJRCXL" role="10QFUP" />
               <node concept="3uibUv" id="AdckQJR_23" role="10QFUM">
-                <ref role="3uigEE" to="z1c3:~MPSProject" resolve="jetbrains.mps.project.MPSProject" />
+                <ref role="3uigEE" to="z1c3:~MPSProject" resolve="MPSProject" />
               </node>
             </node>
           </node>
@@ -12014,7 +12014,7 @@
           <node concept="3cpWsn" id="AdckQJR_24" role="3cpWs9">
             <property role="TrG5h" value="spec" />
             <node concept="3uibUv" id="AdckQJR_26" role="1tU5fm">
-              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="io.modelcontextprotocol.server.McpServerFeatures.SyncToolSpecification" />
+              <ref role="3uigEE" to="zbzf:~McpServerFeatures$SyncToolSpecification" resolve="McpServerFeatures.SyncToolSpecification" />
             </node>
             <node concept="2YIFZM" id="AdckQJR_3V" role="33vP2m">
               <ref role="1Pybhc" to="zeev:AdckQJ3CGh" resolve="JetBrainsMPSExecutionMcpToolset" />
@@ -12051,7 +12051,7 @@
           <node concept="3cpWsn" id="AdckQJR_2e" role="3cpWs9">
             <property role="TrG5h" value="arguments" />
             <node concept="3uibUv" id="AdckQJR_2g" role="1tU5fm">
-              <ref role="3uigEE" to="33ny:~Map" resolve="java.util.Map" />
+              <ref role="3uigEE" to="33ny:~Map" resolve="Map" />
               <node concept="3uibUv" id="AdckQJR_2h" role="11_B2D">
                 <ref role="3uigEE" to="wyt6:~String" resolve="String" />
               </node>
@@ -12077,7 +12077,7 @@
           <node concept="3cpWsn" id="AdckQJR_2m" role="3cpWs9">
             <property role="TrG5h" value="missing" />
             <node concept="3uibUv" id="AdckQJR_2o" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
             </node>
             <node concept="2OqwBi" id="AdckQJR_rb" role="33vP2m">
               <node concept="2OqwBi" id="AdckQJR_fN" role="2Oq$k0">
@@ -12205,7 +12205,7 @@
           <node concept="3cpWsn" id="AdckQJR_2T" role="3cpWs9">
             <property role="TrG5h" value="unknown" />
             <node concept="3uibUv" id="AdckQJR_2V" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
             </node>
             <node concept="2OqwBi" id="AdckQJR_ua" role="33vP2m">
               <node concept="2OqwBi" id="AdckQJR_k8" role="2Oq$k0">
@@ -12333,7 +12333,7 @@
           <node concept="3cpWsn" id="AdckQJR_3s" role="3cpWs9">
             <property role="TrG5h" value="malformed" />
             <node concept="3uibUv" id="AdckQJR_3u" role="1tU5fm">
-              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="io.modelcontextprotocol.spec.McpSchema.CallToolResult" />
+              <ref role="3uigEE" to="ohr7:~McpSchema$CallToolResult" resolve="McpSchema.CallToolResult" />
             </node>
             <node concept="2OqwBi" id="AdckQJR_x9" role="33vP2m">
               <node concept="2OqwBi" id="AdckQJR_ot" role="2Oq$k0">

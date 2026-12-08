@@ -22,11 +22,11 @@
     <dependency reexport="false">f789fa8c-cc06-48c8-a575-1de373697d60(io.f1re.ai.mps.mcp.stubs)</dependency>
   </dependencies>
   <languageVersions>
-    <language slang="l:d0bb2012-f085-4b7a-81eb-1da93d10238f:io.f1re.ai.mps.agent" version="0" />
-    <language slang="l:7756919d-c146-4a73-8af4-93185fdaaace:io.f1re.ai.mps.agent.control" version="0" />
-    <language slang="l:bea30f1b-7b48-4709-bafb-5782291a08b0:io.f1re.ai.mps.mcp.extensions" version="0" />
-    <language slang="l:8ece8049-94db-40c8-adfd-01fc74cac57d:io.f1re.ai.mps.mcp.inlineJson" version="0" />
     <language slang="l:623d0b35-c173-4436-b619-a3bc9e5744ed:io.f1re.ai.mps.mcp.toolSchema" version="0" />
+    <language slang="l:d0bb2012-f085-4b7a-81eb-1da93d10238f:io.f1re.genie.agent" version="0" />
+    <language slang="l:7756919d-c146-4a73-8af4-93185fdaaace:io.f1re.genie.agent.control" version="0" />
+    <language slang="l:bea30f1b-7b48-4709-bafb-5782291a08b0:io.f1re.genie.mcp.extensions" version="0" />
+    <language slang="l:8ece8049-94db-40c8-adfd-01fc74cac57d:io.f1re.genie.mcp.json" version="0" />
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
     <language slang="l:fd392034-7849-419d-9071-12563d152375:jetbrains.mps.baseLanguage.closures" version="0" />
     <language slang="l:83888646-71ce-4f1c-9c53-c54016f6ad4f:jetbrains.mps.baseLanguage.collections" version="2" />

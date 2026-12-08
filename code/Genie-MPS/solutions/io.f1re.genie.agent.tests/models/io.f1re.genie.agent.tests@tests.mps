@@ -4505,7 +4505,7 @@
                   <node concept="7CXmI" id="1ObYLEoKyZb" role="lGtFl">
                     <node concept="30Omv" id="1ObYLEoKyZc" role="7EUXB">
                       <node concept="3uibUv" id="1ObYLEoKyZe" role="31d$z">
-                        <ref role="3uigEE" to="wyt6:~String" />
+                        <ref role="3uigEE" to="wyt6:~String" resolve="String" />
                       </node>
                     </node>
                   </node>
