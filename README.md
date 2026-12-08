@@ -1,7 +1,8 @@
 # Genie-MPS
 
-Genie-MPS (GENIE: **G**overned **E**nvironment for **N**ode-level **I**ntelligent **E**ngineering) is a
-collection of DSLs for [JetBrains MPS](https://www.jetbrains.com/mps/) that let MPS developers
+_**G**overned **E**nvironment for **N**ode-level **I**ntelligent **E**ngineering_
+
+Genie-MPS is a collection of DSLs for [JetBrains MPS](https://www.jetbrains.com/mps/) that let MPS developers
 model how LLMs access their projects. Instead of handing an agent generic, low-level model editing, a language
 author describes in MPS itself what an agent may read and change, and what it should know about the
 language.
