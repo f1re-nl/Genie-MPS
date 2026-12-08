@@ -25,8 +25,8 @@ them.
 
 ## Requirements
 
-- JetBrains MPS 2024.1.6 (this branch; other MPS versions live on their own branches)
-- JDK 17, the Java version MPS 2024.1 runs on (other MPS versions need the JDK their MPS ships with)
+- JetBrains MPS 2024.3.2 (this branch; other MPS versions live on their own branches)
+- JDK 21, the Java version MPS 2024.3 runs on (other MPS versions need the JDK their MPS ships with)
 - A GitHub account and a personal access token with the `read:packages` scope (see below)
 - Node.js, for the reconnecting MCP bridge used by Claude Code (optional: `socat` also works)
 
@@ -106,7 +106,7 @@ and the MCP Inspector.
 
 ## Developing Genie in MPS
 
-Open `code/Genie-MPS` in MPS 2024.1.6 after running `./gradlew resolveMcpServer` (or any build): the project
+Open `code/Genie-MPS` in MPS 2024.3.2 after running `./gradlew resolveMcpServer` (or any build): the project
 library `MpsMcpBackport` points at `build/dependencies/MpsMcpBackport`.
 
 | Module | Purpose |

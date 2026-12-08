@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '21'
 
       # Caches ~/.gradle, which includes the MPS distribution and MPS-MCP-Port downloads.
       - uses: gradle/actions/setup-gradle@v4
