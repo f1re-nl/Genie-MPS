@@ -1,6 +1,8 @@
-# F1re Genie
+# Genie-MPS
 
-F1re Genie is a collection of DSLs for [JetBrains MPS](https://www.jetbrains.com/mps/) that let MPS developers
+_**G**overned **E**nvironment for **N**ode-level **I**ntelligent **E**ngineering_
+
+Genie-MPS is a collection of DSLs for [JetBrains MPS](https://www.jetbrains.com/mps/) that let MPS developers
 model how LLMs access their projects. Instead of handing an agent generic, low-level model editing, a language
 author describes in MPS itself what an agent may read and change, and what it should know about the
 language.
@@ -56,7 +58,7 @@ Without the token, `resolveMcpServer` and every task that depends on it fails wi
 
 On Windows use `gradlew.bat copyPlugin`.
 The build downloads MPS and MPS-MCP-Port into `build/`, generates and compiles the MPS project in
-`code/F1re-Genie`, and writes the plugin to `build/artifacts/f1reGenie.zip`.
+`code/Genie-MPS`, and writes the plugin to `build/artifacts/genie-mps.zip`.
 
 **Close MPS before running Gradle.** The build replaces `build/dependencies/MpsMcpBackport`, the MPS-MCP-Port
 library the open project uses, which breaks the running MCP server.
@@ -70,8 +72,8 @@ library the open project uses, which breaks the running MCP server.
 This builds the plugin and runs the MPS tests (`io.f1re.genie.agent.tests` and `io.f1re.genie.mcp.validation`)
 in a headless MPS.
 
-JUnit reports are written to `code/F1re-Genie/build/tmp/f1reGeniePlugins/TEST-*.xml`.
-Test modules are listed in the `genieTests` section of the `f1reGeniePlugins` build project
+JUnit reports are written to `code/Genie-MPS/build/tmp/genieMpsPlugins/TEST-*.xml`.
+Test modules are listed in the `genieTests` section of the `genieMpsPlugins` build project
 (`io.f1re.genie.build`); add new test modules there.
 
 `io.f1re.genie.mcp.validation.helper` is an empty solution on purpose: the headless test run needs it, so
@@ -84,15 +86,15 @@ Genie and MPS-MCP-Port are both added to your MPS project as **project libraries
 1. Add MPS-MCP-Port as a project library: Genie's modules depend on it. `./gradlew resolveMcpServer` unpacks the release this branch
    uses into `build/dependencies/MpsMcpBackport`; add that folder, or your own unpacked copy of the same
    release.
-2. Unpack `build/artifacts/f1reGenie.zip` (from `./gradlew copyPlugin`) and add the `F1reGenie` folder as a
+2. Unpack `build/artifacts/genie-mps.zip` (from `./gradlew copyPlugin`) and add the `GenieMps` folder as a
    project library.
 3. Reopen your project so MPS loads both libraries. The MCP server listens on `127.0.0.1:6395` once the project has loaded.
 4. Connect an MCP client. This repository's `.mcp.json` registers the server for Claude Code twice:
 
    | Entry | Command | Use |
    | --- | --- | --- |
-   | `f1re-genie-mcp-win` | `node build/dependencies/MpsMcpBackport/scripts/mcp-bridge.js` | Any OS with Node.js; reconnects when MPS reloads classes |
-   | `f1re-genie-mcp-linux` | `socat - TCP:127.0.0.1:6395` | Plain relay, no reconnect |
+   | `genie-mps-mcp-win` | `node build/dependencies/MpsMcpBackport/scripts/mcp-bridge.js` | Any OS with Node.js; reconnects when MPS reloads classes |
+   | `genie-mps-mcp-linux` | `socat - TCP:127.0.0.1:6395` | Plain relay, no reconnect |
 
    The Node bridge is part of the MPS-MCP-Port download, so run `./gradlew resolveMcpServer` once on a fresh
    clone before starting Claude Code. For your own project, point the `node` entry at `scripts/mcp-bridge.js`
@@ -104,7 +106,7 @@ and the MCP Inspector.
 
 ## Developing Genie in MPS
 
-Open `code/F1re-Genie` in MPS 2024.1.6 after running `./gradlew resolveMcpServer` (or any build): the project
+Open `code/Genie-MPS` in MPS 2024.1.6 after running `./gradlew resolveMcpServer` (or any build): the project
 library `MpsMcpBackport` points at `build/dependencies/MpsMcpBackport`.
 
 | Module | Purpose |

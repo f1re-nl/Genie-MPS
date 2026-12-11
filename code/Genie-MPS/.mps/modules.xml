@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="MPSProject">
-    <projectModules />
+    <projectModules>
+      <modulePath path="$PROJECT_DIR$/devkits/io.f1re.genie.devkit/io.f1re.genie.devkit.devkit" folder="" />
+      <modulePath path="$PROJECT_DIR$/languages/io.f1re.genie.agent.control/io.f1re.genie.agent.control.mpl" folder="agent" />
+      <modulePath path="$PROJECT_DIR$/languages/io.f1re.genie.agent.knowledge/io.f1re.genie.agent.knowledge.mpl" folder="agent" />
+      <modulePath path="$PROJECT_DIR$/languages/io.f1re.genie.agent/io.f1re.genie.agent.mpl" folder="agent" />
+      <modulePath path="$PROJECT_DIR$/languages/io.f1re.genie.mcp.descriptions/io.f1re.genie.mcp.descriptions.mpl" folder="mcp" />
+      <modulePath path="$PROJECT_DIR$/languages/io.f1re.genie.mcp.extensions/io.f1re.genie.mcp.extensions.mpl" folder="mcp" />
+      <modulePath path="$PROJECT_DIR$/languages/io.f1re.genie.mcp.json/io.f1re.genie.mcp.json.mpl" folder="mcp" />
+      <modulePath path="$PROJECT_DIR$/languages/io.f1re.genie.sandbox.playground/io.f1re.genie.sandbox.playground.mpl" folder="sandbox" />
+      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.agent.runtime/io.f1re.genie.agent.runtime.msd" folder="agent" />
+      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.agent.tests/io.f1re.genie.agent.tests.msd" folder="tests" />
+      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.build/io.f1re.genie.build.msd" folder="build" />
+      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.mcp.tools/io.f1re.genie.mcp.tools.msd" folder="mcp" />
+      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.mcp.validation.helper/io.f1re.genie.mcp.validation.helper.msd" folder="mcp.validation" />
+      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.mcp.validation/io.f1re.genie.mcp.validation.msd" folder="mcp.validation" />
+      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.sandbox.descriptions/io.f1re.genie.sandbox.descriptions.msd" folder="sandbox" />
+    </projectModules>
   </component>
 </project>
