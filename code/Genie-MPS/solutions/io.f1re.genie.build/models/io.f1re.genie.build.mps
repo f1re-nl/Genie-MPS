@@ -176,6 +176,14 @@
   <node concept="1l3spW" id="5RzOk$jslpm">
     <property role="TrG5h" value="genieMpsPlugins" />
     <property role="2DA0ip" value="../.." />
+    <node concept="398rNT" id="7txUncD00tm" role="1l3spd">
+      <property role="TrG5h" value="genie.home" />
+      <node concept="55IIr" id="7txUncD00tt" role="398pKh">
+        <node concept="2Ry0Ak" id="7txUncD00tv" role="iGT6I">
+          <property role="2Ry0Am" value="." />
+        </node>
+      </node>
+    </node>
     <node concept="10PD9b" id="5RzOk$jslpn" role="10PD9s" />
     <node concept="3b7kt6" id="5RzOk$jslpo" role="10PD9s" />
     <node concept="398rNT" id="5RzOk$jslpp" role="1l3spd">
@@ -222,6 +230,10 @@
       <node concept="m$_wl" id="5RzOk$jsX22" role="39821P">
         <ref role="m_rDy" node="5RzOk$jsX1N" resolve="GenieMps" />
         <node concept="pUk6x" id="5RzOk$jsX23" role="pUk7w" />
+      </node>
+      <node concept="m$_wl" id="7PnnRuUhAap" role="39821P">
+        <ref role="m_rDy" node="7PnnRuUhAa2" />
+        <node concept="pUk6x" id="7PnnRuUhAar" role="pUk7w" />
       </node>
       <node concept="398223" id="76ObMmd1tst" role="39821P">
         <node concept="3_J27D" id="76ObMmd1tsu" role="Nbhlr">
@@ -281,6 +293,37 @@
         <ref role="m$_y1" to="4v4w:5RzOk$jsX1N" resolve="MpsMcpBackport" />
       </node>
     </node>
+    <node concept="m$_wf" id="7PnnRuUhAa2" role="3989C9">
+      <property role="m$_wk" value="GenieMpsBuild" />
+      <node concept="3_J27D" id="7PnnRuUhAa6" role="m$_yQ">
+        <node concept="3Mxwew" id="7PnnRuUhAa7" role="3MwsjC">
+          <property role="3MwjfP" value="Genie-MPS-Build" />
+        </node>
+      </node>
+      <node concept="3_J27D" id="7PnnRuUhAa8" role="m_cZH">
+        <node concept="3Mxwew" id="7PnnRuUhAa9" role="3MwsjC">
+          <property role="3MwjfP" value="GenieMpsBuild" />
+        </node>
+      </node>
+      <node concept="3_J27D" id="7PnnRuUhAaa" role="m$_w8">
+        <node concept="3Mxwew" id="7PnnRuUhAab" role="3MwsjC">
+          <property role="3MwjfP" value="0.1" />
+        </node>
+      </node>
+      <node concept="2iUeEo" id="7PnnRuUhAac" role="2iVFfd">
+        <property role="2iUeEt" value="F1re.io" />
+        <property role="2iUeEu" value="https://www.f1re.io/" />
+      </node>
+      <node concept="m$f5U" id="7PnnRuUhAad" role="m$_yh">
+        <ref role="m$f5T" node="7txUncD00t9" resolve="GenieMpsBuild" />
+      </node>
+      <node concept="m$_yC" id="7PnnRuUhAae" role="m$_yJ">
+        <ref role="m$_y1" to="ffeo:5HVSRHdVm9a" resolve="jetbrains.mps.build" />
+      </node>
+      <node concept="m$_yC" id="7PnnRuUhAaf" role="m$_yJ">
+        <ref role="m$_y1" to="4v4w:61Y3j7OVJTU" resolve="MpsMcpBackportBuild" />
+      </node>
+    </node>
     <node concept="2G$12M" id="5RzOk$jsX1M" role="3989C9">
       <property role="TrG5h" value="GenieMps" />
       <node concept="1E1JtD" id="2gAjEsN1Ai3" role="2G$12L">
@@ -302,19 +345,20 @@
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="20$hXdzoE_T" role="1HemKq">
-            <node concept="55IIr" id="3hQTO2O4PFz" role="3LXTmr">
-              <node concept="2Ry0Ak" id="2exTBGWQvs4" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00tP" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00tH" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00tI" role="iGT6I">
                 <property role="2Ry0Am" value="languages" />
-                <node concept="2Ry0Ak" id="3zIBChP54Yo" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00tJ" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.agent" />
-                  <node concept="2Ry0Ak" id="2Ae4venw2sm" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00tK" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="2vihllYTkzt" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00tQ" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -389,19 +433,20 @@
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="1My4MEVeHOx" role="1HemKq">
-            <node concept="55IIr" id="1My4MEVeHOt" role="3LXTmr">
-              <node concept="2Ry0Ak" id="1My4MEVeHOu" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00tZ" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00tR" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00tS" role="iGT6I">
                 <property role="2Ry0Am" value="languages" />
-                <node concept="2Ry0Ak" id="1My4MEVeHOv" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00tT" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.agent.control" />
-                  <node concept="2Ry0Ak" id="1My4MEVeHOw" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00tU" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="1My4MEVeHOy" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00u0" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -428,22 +473,23 @@
             <property role="3ZfqAx" value="generator/templates" />
             <property role="1Hdu6h" value="true" />
             <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="1My4MEVeHOG" role="1HemKq">
-              <node concept="55IIr" id="1My4MEVeHOB" role="3LXTmr">
-                <node concept="2Ry0Ak" id="1My4MEVeHOC" role="iGT6I">
+            <node concept="3LXTmp" id="7txUncD00ub" role="1HemKq">
+              <node concept="398BVA" id="7txUncD00u1" role="3LXTmr">
+                <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+                <node concept="2Ry0Ak" id="7txUncD00u2" role="iGT6I">
                   <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="1My4MEVeHOD" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00u3" role="2Ry0An">
                     <property role="2Ry0Am" value="io.f1re.genie.agent.control" />
-                    <node concept="2Ry0Ak" id="1My4MEVeHOE" role="2Ry0An">
+                    <node concept="2Ry0Ak" id="7txUncD00u4" role="2Ry0An">
                       <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="1My4MEVeHOF" role="2Ry0An">
+                      <node concept="2Ry0Ak" id="7txUncD00u5" role="2Ry0An">
                         <property role="2Ry0Am" value="templates" />
                       </node>
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="3qWCbU" id="1My4MEVeHOH" role="3LXTna">
+              <node concept="3qWCbU" id="7txUncD00uc" role="3LXTna">
                 <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
               </node>
             </node>
@@ -619,19 +665,20 @@
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="1My4MEVeHOU" role="1HemKq">
-            <node concept="55IIr" id="1My4MEVeHOQ" role="3LXTmr">
-              <node concept="2Ry0Ak" id="1My4MEVeHOR" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00ul" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00ud" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00ue" role="iGT6I">
                 <property role="2Ry0Am" value="languages" />
-                <node concept="2Ry0Ak" id="1My4MEVeHOS" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00uf" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.agent.knowledge" />
-                  <node concept="2Ry0Ak" id="1My4MEVeHOT" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00ug" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="1My4MEVeHOV" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00um" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -658,22 +705,23 @@
             <property role="3ZfqAx" value="generator/templates" />
             <property role="1Hdu6h" value="true" />
             <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="1My4MEVeHP3" role="1HemKq">
-              <node concept="55IIr" id="1My4MEVeHOY" role="3LXTmr">
-                <node concept="2Ry0Ak" id="1My4MEVeHOZ" role="iGT6I">
+            <node concept="3LXTmp" id="7txUncD00ux" role="1HemKq">
+              <node concept="398BVA" id="7txUncD00un" role="3LXTmr">
+                <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+                <node concept="2Ry0Ak" id="7txUncD00uo" role="iGT6I">
                   <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="1My4MEVeHP0" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00up" role="2Ry0An">
                     <property role="2Ry0Am" value="io.f1re.genie.agent.knowledge" />
-                    <node concept="2Ry0Ak" id="1My4MEVeHP1" role="2Ry0An">
+                    <node concept="2Ry0Ak" id="7txUncD00uq" role="2Ry0An">
                       <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="1My4MEVeHP2" role="2Ry0An">
+                      <node concept="2Ry0Ak" id="7txUncD00ur" role="2Ry0An">
                         <property role="2Ry0Am" value="templates" />
                       </node>
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="3qWCbU" id="1My4MEVeHP4" role="3LXTna">
+              <node concept="3qWCbU" id="7txUncD00uy" role="3LXTna">
                 <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
               </node>
             </node>
@@ -827,21 +875,22 @@
         </node>
         <node concept="1BupzO" id="5RzOk$jsX2a" role="3bR31x">
           <property role="3ZfqAx" value="models" />
-          <property role="1Hdu6h" value="false" />
+          <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="5RzOk$jsX2b" role="1HemKq">
-            <node concept="55IIr" id="5RzOk$jsX26" role="3LXTmr">
-              <node concept="2Ry0Ak" id="5RzOk$jsX27" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00uF" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00uz" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00u$" role="iGT6I">
                 <property role="2Ry0Am" value="languages" />
-                <node concept="2Ry0Ak" id="5RzOk$jsX28" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00u_" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.mcp.descriptions" />
-                  <node concept="2Ry0Ak" id="5RzOk$jsX29" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00uA" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="5RzOk$jsX2c" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00uG" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -879,21 +928,22 @@
         </node>
         <node concept="1BupzO" id="5RzOk$jsX2q" role="3bR31x">
           <property role="3ZfqAx" value="models" />
-          <property role="1Hdu6h" value="false" />
+          <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="5RzOk$jsX2r" role="1HemKq">
-            <node concept="55IIr" id="5RzOk$jsX2m" role="3LXTmr">
-              <node concept="2Ry0Ak" id="5RzOk$jsX2n" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00uP" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00uH" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00uI" role="iGT6I">
                 <property role="2Ry0Am" value="languages" />
-                <node concept="2Ry0Ak" id="5RzOk$jsX2o" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00uJ" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.mcp.json" />
-                  <node concept="2Ry0Ak" id="5RzOk$jsX2p" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00uK" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="5RzOk$jsX2s" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00uQ" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -920,24 +970,25 @@
           </node>
           <node concept="1BupzO" id="5RzOk$jsX2D" role="3bR31x">
             <property role="3ZfqAx" value="generator/templates" />
-            <property role="1Hdu6h" value="false" />
+            <property role="1Hdu6h" value="true" />
             <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="5RzOk$jsX2E" role="1HemKq">
-              <node concept="55IIr" id="5RzOk$jsX2$" role="3LXTmr">
-                <node concept="2Ry0Ak" id="5RzOk$jsX2_" role="iGT6I">
+            <node concept="3LXTmp" id="7txUncD00v1" role="1HemKq">
+              <node concept="398BVA" id="7txUncD00uR" role="3LXTmr">
+                <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+                <node concept="2Ry0Ak" id="7txUncD00uS" role="iGT6I">
                   <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="5RzOk$jsX2A" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00uT" role="2Ry0An">
                     <property role="2Ry0Am" value="io.f1re.genie.mcp.json" />
-                    <node concept="2Ry0Ak" id="5RzOk$jsX2B" role="2Ry0An">
+                    <node concept="2Ry0Ak" id="7txUncD00uU" role="2Ry0An">
                       <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="5RzOk$jsX2C" role="2Ry0An">
+                      <node concept="2Ry0Ak" id="7txUncD00uV" role="2Ry0An">
                         <property role="2Ry0Am" value="templates" />
                       </node>
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="3qWCbU" id="5RzOk$jsX2F" role="3LXTna">
+              <node concept="3qWCbU" id="7txUncD00v2" role="3LXTna">
                 <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
               </node>
             </node>
@@ -1004,19 +1055,20 @@
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="49KTWi2Ikpk" role="1HemKq">
-            <node concept="55IIr" id="49KTWi2Ikpf" role="3LXTmr">
-              <node concept="2Ry0Ak" id="49KTWi2Ikpg" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00vb" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00v3" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00v4" role="iGT6I">
                 <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="49KTWi2Ikph" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00v5" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.mcp.tools" />
-                  <node concept="2Ry0Ak" id="49KTWi2Ikpi" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00v6" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="49KTWi2Ikpl" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00vc" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -1097,19 +1149,20 @@
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="5lrJRxFvBaF" role="1HemKq">
-            <node concept="55IIr" id="5lrJRxFvBaA" role="3LXTmr">
-              <node concept="2Ry0Ak" id="5lrJRxFvBaB" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00vl" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00vd" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00ve" role="iGT6I">
                 <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="5lrJRxFvBaC" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00vf" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.agent.runtime" />
-                  <node concept="2Ry0Ak" id="5lrJRxFvBaD" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00vg" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="5lrJRxFvBaG" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00vm" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -1154,19 +1207,20 @@
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="4VHrAXHPuzX" role="1HemKq">
-            <node concept="55IIr" id="4VHrAXHPuzS" role="3LXTmr">
-              <node concept="2Ry0Ak" id="4VHrAXHPuzT" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00vv" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00vn" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00vo" role="iGT6I">
                 <property role="2Ry0Am" value="languages" />
-                <node concept="2Ry0Ak" id="4VHrAXHPuzU" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00vp" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.mcp.extensions" />
-                  <node concept="2Ry0Ak" id="4VHrAXHPuzV" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00vq" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="4VHrAXHPuzY" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00vw" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -1188,22 +1242,23 @@
             <property role="3ZfqAx" value="generator/templates" />
             <property role="1Hdu6h" value="true" />
             <property role="1HemKv" value="true" />
-            <node concept="3LXTmp" id="4VHrAXHPu$a" role="1HemKq">
-              <node concept="55IIr" id="4VHrAXHPu$4" role="3LXTmr">
-                <node concept="2Ry0Ak" id="4VHrAXHPu$5" role="iGT6I">
+            <node concept="3LXTmp" id="7txUncD00vF" role="1HemKq">
+              <node concept="398BVA" id="7txUncD00vx" role="3LXTmr">
+                <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+                <node concept="2Ry0Ak" id="7txUncD00vy" role="iGT6I">
                   <property role="2Ry0Am" value="languages" />
-                  <node concept="2Ry0Ak" id="4VHrAXHPu$6" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00vz" role="2Ry0An">
                     <property role="2Ry0Am" value="io.f1re.genie.mcp.extensions" />
-                    <node concept="2Ry0Ak" id="4VHrAXHPu$7" role="2Ry0An">
+                    <node concept="2Ry0Ak" id="7txUncD00v$" role="2Ry0An">
                       <property role="2Ry0Am" value="generator" />
-                      <node concept="2Ry0Ak" id="4VHrAXHPu$8" role="2Ry0An">
+                      <node concept="2Ry0Ak" id="7txUncD00v_" role="2Ry0An">
                         <property role="2Ry0Am" value="templates" />
                       </node>
                     </node>
                   </node>
                 </node>
               </node>
-              <node concept="3qWCbU" id="4VHrAXHPu$b" role="3LXTna">
+              <node concept="3qWCbU" id="7txUncD00vG" role="3LXTna">
                 <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
               </node>
             </node>
@@ -1439,19 +1494,20 @@
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="76ObMmd18IL" role="1HemKq">
-            <node concept="55IIr" id="76ObMmd18IN" role="3LXTmr">
-              <node concept="2Ry0Ak" id="76ObMmd18IO" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00vP" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00vH" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00vI" role="iGT6I">
                 <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="76ObMmd18IP" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00vJ" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.agent.tests" />
-                  <node concept="2Ry0Ak" id="76ObMmd18IQ" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00vK" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="76ObMmd18IR" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00vQ" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
           </node>
@@ -1527,21 +1583,74 @@
           <property role="3ZfqAx" value="models" />
           <property role="1Hdu6h" value="true" />
           <property role="1HemKv" value="true" />
-          <node concept="3LXTmp" id="76ObMmd18J4" role="1HemKq">
-            <node concept="55IIr" id="76ObMmd18J6" role="3LXTmr">
-              <node concept="2Ry0Ak" id="76ObMmd18J7" role="iGT6I">
+          <node concept="3LXTmp" id="7txUncD00vZ" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00vR" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00vS" role="iGT6I">
                 <property role="2Ry0Am" value="solutions" />
-                <node concept="2Ry0Ak" id="76ObMmd18J8" role="2Ry0An">
+                <node concept="2Ry0Ak" id="7txUncD00vT" role="2Ry0An">
                   <property role="2Ry0Am" value="io.f1re.genie.mcp.validation" />
-                  <node concept="2Ry0Ak" id="76ObMmd18J9" role="2Ry0An">
+                  <node concept="2Ry0Ak" id="7txUncD00vU" role="2Ry0An">
                     <property role="2Ry0Am" value="models" />
                   </node>
                 </node>
               </node>
             </node>
-            <node concept="3qWCbU" id="76ObMmd18Ja" role="3LXTna">
+            <node concept="3qWCbU" id="7txUncD00w0" role="3LXTna">
               <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
             </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2G$12M" id="7txUncD00t9" role="3989C9">
+      <property role="TrG5h" value="GenieMpsBuild" />
+      <node concept="1E1JtA" id="7txUncD00td" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="io.f1re.genie.build" />
+        <property role="3LESm3" value="3d3c85ca-e2d3-45eb-9950-27453320ffce" />
+        <property role="aoJFB" value="eYcmk9QOli/sources" />
+        <node concept="55IIr" id="7txUncD00ty" role="3LF7KH">
+          <node concept="2Ry0Ak" id="7txUncD00tA" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="7txUncD00tD" role="2Ry0An">
+              <property role="2Ry0Am" value="io.f1re.genie.build" />
+              <node concept="2Ry0Ak" id="7txUncD00tG" role="2Ry0An">
+                <property role="2Ry0Am" value="io.f1re.genie.build.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7txUncD00w1" role="3bR37C">
+          <node concept="3bR9La" id="7txUncD00w2" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:78GwwOvB3tw" resolve="jetbrains.mps.ide.build" />
+          </node>
+        </node>
+        <node concept="1BupzO" id="7txUncD00wb" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="7txUncD00wc" role="1HemKq">
+            <node concept="398BVA" id="7txUncD00w3" role="3LXTmr">
+              <ref role="398BVh" node="7txUncD00tm" resolve="genie.home" />
+              <node concept="2Ry0Ak" id="7txUncD00w4" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="7txUncD00w5" role="2Ry0An">
+                  <property role="2Ry0Am" value="io.f1re.genie.build" />
+                  <node concept="2Ry0Ak" id="7txUncD00w6" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="7txUncD00wd" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="7PnnRuUhA9Q" role="3bR37C">
+          <node concept="3bR9La" id="7PnnRuUhA9S" role="1SiIV1">
+            <ref role="3bR37D" to="4v4w:61Y3j7OVICz" resolve="io.f1re.ai.mps.build" />
           </node>
         </node>
       </node>
