@@ -17,7 +17,7 @@ import java.util.regex.Pattern
 ext {
     mpsVersion = '2025.1.3'
     // MPS-MCP-Port release; its version must start with mpsVersion.
-    mcpServerVersion = '2025.1.3.3'
+    mcpServerVersion = '2025.1.3.5'
     dependenciesDir = layout.buildDirectory.dir('dependencies').get().asFile
     mpsHomeDir = layout.buildDirectory.dir('mps').get().asFile
     artifactsDir = layout.buildDirectory.dir('artifacts').get().asFile
@@ -141,8 +141,9 @@ tasks.named('check') {
 // there), so the distributable zip is made here.
 tasks.register('copyPlugin', Zip) {
     dependsOn assemble
-    description = 'Zips the built GenieMps plugin into build/artifacts/genie-mps.zip'
+    description = 'Zips the built GenieMps and GenieMpsBuild plugins into build/artifacts/genie-mps.zip'
     from('code/Genie-MPS/build/artifacts/genieMpsPlugins/GenieMps') { into 'GenieMps' }
+    from('code/Genie-MPS/build/artifacts/genieMpsPlugins/GenieMpsBuild') { into 'GenieMpsBuild' }
     archiveFileName = 'genie-mps.zip'
     destinationDirectory = artifactsDir
 }
