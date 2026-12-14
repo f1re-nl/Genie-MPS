@@ -1,0 +1,50 @@
+name: Publish the Genie plugin
+
+# Pushing a tag v<mpsVersion>.<n> (e.g. v2024.1.6.1) on a version branch builds,
+# tests and publishes io.f1re.genie:genie-mps:<mpsVersion>.<n> to GitHub
+# Packages. The build refuses a tag whose version does not start with the
+# branch's mpsVersion (gradle.properties). Versions are immutable there, so
+# every release needs a new tag.
+on:
+  push:
+    tags: [ "v*" ]
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: jetbrains
+          java-version: '17'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # The MPS test environment needs an AWT toolkit, even without windows, and
+      # forces java.awt.headless itself; a virtual X server provides one.
+      - name: Install a virtual X server
+        run: sudo apt-get update && sudo apt-get install -y xvfb
+
+      # GITHUB_TOKEN publishes; GPR_TOKEN, if set, reads the MPS-MCP-Port package.
+      - name: Build, run the MPS tests and publish
+        run: xvfb-run -a ./gradlew publish -Pversion=${GITHUB_REF_NAME#v}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GPR_TOKEN: ${{ secrets.GPR_TOKEN }}
+
+      - name: Upload the MPS test reports
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: mps-test-reports
+          path: |
+            code/Genie-MPS/TEST-*.xml
+            code/Genie-MPS/build/tmp/genieMpsPlugins/TEST-*.xml
+          if-no-files-found: ignore
