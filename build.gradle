@@ -7,7 +7,19 @@
 
 plugins {
     id 'base'
+    id 'maven-publish'
     id 'de.itemis.mps.gradle.common' version '1.30.1.1.bc0f59d'
+}
+
+// Published as io.f1re.genie:genie-mps:<version>@zip. Releases pass
+// -Pversion=<mpsVersion>.<n> from the tag; local builds are snapshots.
+// mpsVersion comes from gradle.properties.
+group = 'io.f1re.genie'
+if (version == 'unspecified') {
+    version = "${mpsVersion}-SNAPSHOT"
+} else if (!version.toString().startsWith("${mpsVersion}.")) {
+    // A release tag on another version branch.
+    throw new GradleException("Version ${version} does not match this branch's MPS ${mpsVersion}: tag releases as v${mpsVersion}.<n>")
 }
 
 import de.itemis.mps.gradle.tasks.MpsGenerate
@@ -15,9 +27,8 @@ import de.itemis.mps.gradle.RunAntScript
 import java.util.regex.Pattern
 
 ext {
-    mpsVersion = '2025.1.3'
-    // MPS-MCP-Port release; its version must start with mpsVersion.
-    mcpServerVersion = '2025.1.3.5'
+    // MPS-MCP-Port release <mpsVersion>.<n>; only <n> is set here.
+    mcpServerVersion = "${mpsVersion}.5"
     dependenciesDir = layout.buildDirectory.dir('dependencies').get().asFile
     mpsHomeDir = layout.buildDirectory.dir('mps').get().asFile
     artifactsDir = layout.buildDirectory.dir('artifacts').get().asFile
@@ -37,14 +48,14 @@ repositories {
     // jdom for the Ant <generate> task (not bundled with the MPS artifact).
     maven { url = 'https://cache-redirector.jetbrains.com/intellij-dependencies' }
     // GitHub Packages needs a read:packages token: gpr.key in
-    // ~/.gradle/gradle.properties, or GITHUB_TOKEN. GitHub checks only the
+    // ~/.gradle/gradle.properties, or GPR_TOKEN or GITHUB_TOKEN. GitHub checks only the
     // token, so the user name (gpr.user or GITHUB_ACTOR) is optional.
     maven {
         name = 'MpsMcpPort'
         url = 'https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port'
         credentials {
             username = findProperty('gpr.user') ?: System.getenv('GITHUB_ACTOR') ?: 'token'
-            password = findProperty('gpr.key') ?: System.getenv('GITHUB_TOKEN')
+            password = findProperty('gpr.key') ?: System.getenv('GPR_TOKEN') ?: System.getenv('GITHUB_TOKEN')
         }
         content { includeGroup 'io.f1re.ai.mps' }
     }
@@ -148,4 +159,42 @@ tasks.register('copyPlugin', Zip) {
     destinationDirectory = artifactsDir
 }
 
-defaultTasks 'copyPlugin'
+tasks.named('copyPlugin') {
+    // Only after the tests.
+    mustRunAfter check
+}
+
+// Publishing needs a token with write:packages: GITHUB_TOKEN in CI, or
+// gpr.user/gpr.key in ~/.gradle/gradle.properties.
+publishing {
+    publications {
+        geniePlugin(MavenPublication) {
+            artifactId = 'genie-mps'
+            artifact(tasks.named('copyPlugin')) {
+                extension = 'zip'
+            }
+            pom {
+                name = 'Genie for MPS'
+                description = "Genie plugins for MPS ${mpsVersion}: languages for modelling agent access into DSLs"
+                url = 'https://github.com/f1re-nl/Genie-MPS'
+            }
+        }
+    }
+    repositories {
+        maven {
+            name = 'GitHubPackages'
+            url = 'https://maven.pkg.github.com/f1re-nl/Genie-MPS'
+            credentials {
+                username = findProperty('gpr.user') ?: System.getenv('GITHUB_ACTOR')
+                password = findProperty('gpr.key') ?: System.getenv('GITHUB_TOKEN')
+            }
+        }
+    }
+}
+
+// Only publish what passed the MPS tests.
+tasks.withType(PublishToMavenRepository).configureEach {
+    dependsOn check
+}
+
+defaultTasks 'check', 'copyPlugin'

@@ -44,7 +44,7 @@ GitHub Packages requires a token for Maven downloads, even for public packages.
      gpr.key=<your token>
      ```
 
-   - or as the environment variable `GITHUB_TOKEN`, which is what CI uses.
+   - or as the environment variable `GPR_TOKEN` or `GITHUB_TOKEN`; CI uses the `GPR_TOKEN` secret if set, otherwise its own `GITHUB_TOKEN`.
 
    GitHub checks only the token, so a user name (`gpr.user` or `GITHUB_ACTOR`) is optional.
 
@@ -78,6 +78,13 @@ Test modules are listed in the `genieTests` section of the `genieMpsPlugins` bui
 
 `io.f1re.genie.mcp.validation.helper` is an empty solution on purpose: the headless test run needs it, so
 don't delete it.
+
+## Releasing
+
+The MPS version of a branch is set in `gradle.properties` (`mpsVersion`); change it there when moving a branch
+to a newer MPS. Pushing a tag `v<mpsVersion>.<n>` (for example `v2024.1.6.1`) builds, tests and publishes
+`io.f1re.genie:genie-mps:<mpsVersion>.<n>` to GitHub Packages. The build refuses a tag that does not start
+with the branch's `mpsVersion`, and every release needs a new tag.
 
 ## Using Genie
 
