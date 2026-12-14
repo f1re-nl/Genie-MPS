@@ -27,8 +27,8 @@ import de.itemis.mps.gradle.RunAntScript
 import java.util.regex.Pattern
 
 ext {
-    // MPS-MCP-Port release; its version must start with mpsVersion.
-    mcpServerVersion = '2024.3.2.5'
+    // MPS-MCP-Port release <mpsVersion>.<n>; only <n> is set here.
+    mcpServerVersion = "${mpsVersion}.5"
     dependenciesDir = layout.buildDirectory.dir('dependencies').get().asFile
     mpsHomeDir = layout.buildDirectory.dir('mps').get().asFile
     artifactsDir = layout.buildDirectory.dir('artifacts').get().asFile
