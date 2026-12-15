@@ -23,34 +23,52 @@ These models are generated into tools and resources for the
 [MPS-MCP-Port](https://github.com/f1re-nl/MPS-MCP-Port) server, so any MCP client, such as Claude Code, can use
 them.
 
-## Requirements
+## Getting started
 
-- JetBrains MPS 2024.1.6 (this branch; other MPS versions live on their own branches)
-- JDK 17, the Java version MPS 2024.1 runs on (other MPS versions need the JDK their MPS ships with)
-- A GitHub account and a personal access token with the `read:packages` scope (see below)
-- Node.js, for the reconnecting MCP bridge used by Claude Code (optional: `socat` also works)
+You need JetBrains MPS 2024.1.6 (other MPS versions have their own branches and releases).
 
-### GitHub Packages token
+**1. Add these dependencies to your build project**, and have the build unpack both zips into a folder of your
+choice, for example `build/genie`:
 
-The build downloads the MPS-MCP-Port plugin from GitHub Packages.
-GitHub Packages requires a token for Maven downloads, even for public packages.
+| Dependency | Type | Maven repository |
+| --- | --- | --- |
+| `io.f1re.genie:genie-mps:2024.1.6.1` | `zip` | `https://maven.pkg.github.com/f1re-nl/Genie-MPS` |
+| `io.f1re.ai.mps:mcp-server:2024.1.6.5` | `zip` | `https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port` |
 
-1. Create a classic personal access token on GitHub with the `read:packages` scope
-   (Settings → Developer settings → Personal access tokens).
-2. Give it to Gradle in one of two ways:
-   - in `~/.gradle/gradle.properties` (keep it out of the repository):
+Both repositories need a [GitHub token](#github-packages-token), even though the packages are public.
 
-     ```properties
-     gpr.key=<your token>
-     ```
+**2. Add these unpacked folders to your MPS project as project libraries:**
 
-   - or as the environment variable `GPR_TOKEN` or `GITHUB_TOKEN`; CI uses the `GPR_TOKEN` secret if set, otherwise its own `GITHUB_TOKEN`.
+- `MpsMcpBackport`
+- `GenieMps`
 
-   GitHub checks only the token, so a user name (`gpr.user` or `GITHUB_ACTOR`) is optional.
+That's it. Reopen the project, and the MCP server listens on `127.0.0.1:6395`. Close MPS whenever your build
+unpacks the zips again.
 
-Without the token, `resolveMcpServer` and every task that depends on it fails with a 401 error.
+## Connecting an MCP client
+
+For Claude Code, add this `.mcp.json` to the root of your project (it needs Node.js). Adjust the path if you
+unpacked the zips somewhere other than `build/genie`:
+
+```json
+{
+  "mcpServers": {
+    "genie-mps": {
+      "command": "node",
+      "args": ["build/genie/MpsMcpBackport/scripts/mcp-bridge.js"]
+    }
+  }
+}
+```
+
+The bridge reconnects when MPS reloads classes. The server has no authentication and accepts connections from
+the local machine only. See [docs/MCP_Server_connection.md](docs/MCP_Server_connection.md) for other clients,
+the bridge's settings and its error codes.
 
 ## Building
+
+This is only needed to work on Genie itself. It takes JDK 17, the Java version MPS 2024.1 runs on, and a
+[GitHub Packages token](#github-packages-token).
 
 ```sh
 ./gradlew copyPlugin
@@ -62,6 +80,21 @@ The build downloads MPS and MPS-MCP-Port into `build/`, generates and compiles t
 
 **Close MPS before running Gradle.** The build replaces `build/dependencies/MpsMcpBackport`, the MPS-MCP-Port
 library the open project uses, which breaks the running MCP server.
+
+### GitHub Packages token
+
+Genie and MPS-MCP-Port are downloaded from GitHub Packages, which requires a token for Maven downloads, even for public packages.
+
+1. Create a classic personal access token on GitHub with the `read:packages` scope
+   (Settings → Developer settings → Personal access tokens).
+2. Give it to your build tool as the password for the repositories. GitHub checks only the token, so any user
+   name works. Keep the token out of your repository: Maven reads it from `~/.m2/settings.xml`, Gradle from
+   `~/.gradle/gradle.properties` or an environment variable.
+
+To build Genie itself, set `gpr.key=<your token>` in `~/.gradle/gradle.properties`, or the environment variable
+`GPR_TOKEN` or `GITHUB_TOKEN`. CI uses the `GPR_TOKEN` secret if set, otherwise its own `GITHUB_TOKEN`.
+
+Without the token, the download fails with a 401 error.
 
 ## Running the tests
 
@@ -85,31 +118,6 @@ The MPS version of a branch is set in `gradle.properties` (`mpsVersion`); change
 to a newer MPS. Pushing a tag `v<mpsVersion>.<n>` (for example `v2024.1.6.1`) builds, tests and publishes
 `io.f1re.genie:genie-mps:<mpsVersion>.<n>` to GitHub Packages. The build refuses a tag that does not start
 with the branch's `mpsVersion`, and every release needs a new tag.
-
-## Using Genie
-
-Genie and MPS-MCP-Port are both added to your MPS project as **project libraries**, not installed as plugins.
-
-1. Add MPS-MCP-Port as a project library: Genie's modules depend on it. `./gradlew resolveMcpServer` unpacks the release this branch
-   uses into `build/dependencies/MpsMcpBackport`; add that folder, or your own unpacked copy of the same
-   release.
-2. Unpack `build/artifacts/genie-mps.zip` (from `./gradlew copyPlugin`) and add the `GenieMps` folder as a
-   project library.
-3. Reopen your project so MPS loads both libraries. The MCP server listens on `127.0.0.1:6395` once the project has loaded.
-4. Connect an MCP client. This repository's `.mcp.json` registers the server for Claude Code twice:
-
-   | Entry | Command | Use |
-   | --- | --- | --- |
-   | `genie-mps-mcp-win` | `node build/dependencies/MpsMcpBackport/scripts/mcp-bridge.js` | Any OS with Node.js; reconnects when MPS reloads classes |
-   | `genie-mps-mcp-linux` | `socat - TCP:127.0.0.1:6395` | Plain relay, no reconnect |
-
-   The Node bridge is part of the MPS-MCP-Port download, so run `./gradlew resolveMcpServer` once on a fresh
-   clone before starting Claude Code. For your own project, point the `node` entry at `scripts/mcp-bridge.js`
-   in the MPS-MCP-Port folder you added as a library.
-
-The server has no authentication and accepts connections from the local machine only.
-See [docs/MCP_Server_connection.md](docs/MCP_Server_connection.md) for the bridge's settings, its error codes
-and the MCP Inspector.
 
 ## Developing Genie in MPS
 
