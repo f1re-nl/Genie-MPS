@@ -1,0 +1,19 @@
+name: PR to merge into the next version
+
+on:
+  push:
+    branches:
+      - '2024.1'
+      - '2024.3'
+
+jobs:
+  create-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create PR
+        uses: specificlanguages/cascading-merge@v2
+        with:
+          branch_prefix: '20'
+          merge_prefix: merge/20
+          default_merge_prefix: merge/
+          token: ${{ secrets.CASCADE_TOKEN }}
