@@ -151,6 +151,11 @@
         <child id="8276990574895933172" name="throwable" index="1zc67B" />
       </concept>
       <concept id="1073239437375" name="jetbrains.mps.baseLanguage.structure.NotEqualsExpression" flags="nn" index="3y3z36" />
+      <concept id="1163668896201" name="jetbrains.mps.baseLanguage.structure.TernaryOperatorExpression" flags="nn" index="3K4zz7">
+        <child id="1163668914799" name="condition" index="3K4Cdx" />
+        <child id="1163668922816" name="ifTrue" index="3K4E3e" />
+        <child id="1163668934364" name="ifFalse" index="3K4GZi" />
+      </concept>
       <concept id="1178549954367" name="jetbrains.mps.baseLanguage.structure.IVisible" flags="ngI" index="1B3ioH">
         <child id="1178549979242" name="visibility" index="1B3o_S" />
       </concept>
@@ -243,6 +248,9 @@
         <child id="1216860049632" name="inputNode" index="1iwH7V" />
       </concept>
       <concept id="1216860049635" name="jetbrains.mps.lang.generator.generationContext.structure.TemplateFunctionParameter_generationContext" flags="nn" index="1iwH7S" />
+      <concept id="1229477454423" name="jetbrains.mps.lang.generator.generationContext.structure.GenerationContextOp_GetOriginalCopiedInputByOutput" flags="nn" index="12$id9">
+        <child id="1229477520175" name="outputNode" index="12$y8L" />
+      </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
@@ -2484,9 +2492,39 @@
                     <property role="P4ACc" value="f3061a53-9226-4cc5-a443-f952ceaf5816/1070475926800/1070475926801" />
                     <node concept="3zFVjK" id="4tauPHg9q2J" role="3zH0cK">
                       <node concept="3clFbS" id="3ZelKZlu7Zh" role="2VODD2">
+                        <node concept="3cpWs8" id="3ZelKZlu8A0" role="3cqZAp">
+                          <node concept="3cpWsn" id="3ZelKZlu8A1" role="3cpWs9">
+                            <property role="TrG5h" value="original" />
+                            <node concept="3Tqbb2" id="3ZelKZlu8A2" role="1tU5fm" />
+                            <node concept="2OqwBi" id="3ZelKZlu8A3" role="33vP2m">
+                              <node concept="1iwH7S" id="3ZelKZlu8A4" role="2Oq$k0" />
+                              <node concept="12$id9" id="3ZelKZlu8A5" role="2OqNvi">
+                                <node concept="30H73N" id="3ZelKZlu8A6" role="12$y8L" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
                         <node concept="3clFbF" id="3ZelKZlu7Zi" role="3cqZAp">
                           <node concept="2OqwBi" id="3ZelKZlu7Zk" role="3clFbG">
-                            <node concept="30H73N" id="3ZelKZlu7Zn" role="2Oq$k0" />
+                            <node concept="1PxgMI" id="3ZelKZlu8A7" role="2Oq$k0">
+                              <node concept="1eOMI4" id="3ZelKZlu8A8" role="1m5AlR">
+                                <node concept="3K4zz7" id="3ZelKZlu8A9" role="1eOMHV">
+                                  <node concept="3y3z36" id="3ZelKZlu8Aa" role="3K4Cdx">
+                                    <node concept="37vLTw" id="3ZelKZlu8Ab" role="3uHU7B">
+                                      <ref role="3cqZAo" node="3ZelKZlu8A1" resolve="original" />
+                                    </node>
+                                    <node concept="10Nm6u" id="3ZelKZlu8Ac" role="3uHU7w" />
+                                  </node>
+                                  <node concept="37vLTw" id="3ZelKZlu8Ad" role="3K4E3e">
+                                    <ref role="3cqZAo" node="3ZelKZlu8A1" resolve="original" />
+                                  </node>
+                                  <node concept="30H73N" id="3ZelKZlu7Zn" role="3K4GZi" />
+                                </node>
+                              </node>
+                              <node concept="chp4Y" id="3ZelKZlu8Ae" role="3oSUPX">
+                                <ref role="cht4Q" to="wi3k:6nTuzxImAcJ" resolve="AgentControl" />
+                              </node>
+                            </node>
                             <node concept="3zqWPK" id="1yg1JarZkpq" role="2OqNvi">
                               <ref role="37wK5l" to="k4uk:3ZelKZltE8I" resolve="getToolDescription" />
                             </node>
