@@ -5,6 +5,7 @@ on:
     branches:
       - '2024.1'
       - '2024.3'
+      - '2025.1'
 
 jobs:
   create-pr:
