@@ -25,15 +25,15 @@ them.
 
 ## Getting started
 
-You need JetBrains MPS 2025.1.3 (other MPS versions have their own branches and releases).
+You need JetBrains MPS 2025.2.1 (other MPS versions have their own branches and releases).
 
 **1. Add these dependencies to your build project**, and have the build unpack both zips into a folder of your
 choice, for example `build/genie`:
 
 | Dependency | Type | Maven repository |
 | --- | --- | --- |
-| `io.f1re.genie:genie-mps:2025.1.3.1` | `zip` | `https://maven.pkg.github.com/f1re-nl/Genie-MPS` |
-| `io.f1re.ai.mps:mcp-server:2025.1.3.5` | `zip` | `https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port` |
+| `io.f1re.genie:genie-mps:2025.2.1.1` | `zip` | `https://maven.pkg.github.com/f1re-nl/Genie-MPS` |
+| `io.f1re.ai.mps:mcp-server:2025.2.1.5` | `zip` | `https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port` |
 
 Both repositories need a [GitHub token](#github-packages-token), even though the packages are public.
 
@@ -67,7 +67,7 @@ the bridge's settings and its error codes.
 
 ## Building
 
-This is only needed to work on Genie itself. It takes JDK 21, the Java version MPS 2025.1 runs on, and a
+This is only needed to work on Genie itself. It takes JDK 21, the Java version MPS 2025.2 runs on, and a
 [GitHub Packages token](#github-packages-token).
 
 ```sh
@@ -115,13 +115,13 @@ don't delete it.
 ## Releasing
 
 The MPS version of a branch is set in `gradle.properties` (`mpsVersion`); change it there when moving a branch
-to a newer MPS. Pushing a tag `v<mpsVersion>.<n>` (for example `v2025.1.3.1`) builds, tests and publishes
+to a newer MPS. Pushing a tag `v<mpsVersion>.<n>` (for example `v2025.2.1.1`) builds, tests and publishes
 `io.f1re.genie:genie-mps:<mpsVersion>.<n>` to GitHub Packages. The build refuses a tag that does not start
 with the branch's `mpsVersion`, and every release needs a new tag.
 
 ## Developing Genie in MPS
 
-Open `code/Genie-MPS` in MPS 2025.1.3 after running `./gradlew resolveMcpServer` (or any build): the project
+Open `code/Genie-MPS` in MPS 2025.2.1 after running `./gradlew resolveMcpServer` (or any build): the project
 library `MpsMcpBackport` points at `build/dependencies/MpsMcpBackport`.
 
 | Module | Purpose |
