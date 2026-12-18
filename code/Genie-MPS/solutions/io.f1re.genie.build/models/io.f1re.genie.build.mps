@@ -232,7 +232,7 @@
         <node concept="pUk6x" id="5RzOk$jsX23" role="pUk7w" />
       </node>
       <node concept="m$_wl" id="7PnnRuUhAap" role="39821P">
-        <ref role="m_rDy" node="7PnnRuUhAa2" />
+        <ref role="m_rDy" node="7PnnRuUhAa2" resolve="GenieMpsBuild" />
         <node concept="pUk6x" id="7PnnRuUhAar" role="pUk7w" />
       </node>
       <node concept="398223" id="76ObMmd1tst" role="39821P">
