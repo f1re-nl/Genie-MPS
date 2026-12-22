@@ -20,7 +20,7 @@ download MPS-MCP-Port, and you must close MPS before running Gradle.
 1. Fork the repository and create a branch from the branch for your MPS version (for example `2024.1.6`).
 2. Add your changes. New modules follow the naming and folder layout of the existing `io.f1re.genie.*`
    modules in `code/Genie-MPS`.
-3. Add or update tests in `io.f1re.genie.agent.tests` or `io.f1re.genie.mcp.validation`.
+3. Add or update tests in `io.f1re.genie.agent.tests`.
    A new test module must also be added to the `genieTests` section of the `genieMpsPlugins` build project.
 4. Run `./gradlew check` and make sure it passes.
 5. Open a pull request that says what changed and why, and how you tested it.
