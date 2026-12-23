@@ -10,9 +10,6 @@
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
-      <concept id="1154032098014" name="jetbrains.mps.baseLanguage.structure.AbstractLoopStatement" flags="nn" index="2LF5Ji">
-        <child id="1154032183016" name="body" index="2LFqv$" />
-      </concept>
       <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
         <child id="1197027771414" name="operand" index="2Oq$k0" />
         <child id="1197027833540" name="operation" index="2OqNvi" />
@@ -34,58 +31,13 @@
       <concept id="1206454052847" name="jetbrains.mps.lang.dataFlow.structure.EmitCodeForStatement" flags="nn" index="3AgYrR">
         <child id="1206454079161" name="codeFor" index="3Ah4Yx" />
       </concept>
-      <concept id="1206462858103" name="jetbrains.mps.lang.dataFlow.structure.EmitRetStatement" flags="nn" index="3AM$9J" />
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="1138056143562" name="jetbrains.mps.lang.smodel.structure.SLinkAccess" flags="nn" index="3TrEf2">
         <reference id="1138056516764" name="link" index="3Tt5mk" />
       </concept>
-      <concept id="1138056282393" name="jetbrains.mps.lang.smodel.structure.SLinkListAccess" flags="nn" index="3Tsc0h">
-        <reference id="1138056546658" name="link" index="3TtcxE" />
-      </concept>
-    </language>
-    <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
-      <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
-        <property id="1169194664001" name="name" index="TrG5h" />
-      </concept>
-    </language>
-    <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
-      <concept id="1153943597977" name="jetbrains.mps.baseLanguage.collections.structure.ForEachStatement" flags="nn" index="2Gpval">
-        <child id="1153944400369" name="variable" index="2Gsz3X" />
-        <child id="1153944424730" name="inputSequence" index="2GsD0m" />
-      </concept>
-      <concept id="1153944193378" name="jetbrains.mps.baseLanguage.collections.structure.ForEachVariable" flags="nr" index="2GrKxI" />
-      <concept id="1153944233411" name="jetbrains.mps.baseLanguage.collections.structure.ForEachVariableReference" flags="nn" index="2GrUjf">
-        <reference id="1153944258490" name="variable" index="2Gs0qQ" />
-      </concept>
     </language>
   </registry>
-  <node concept="3_zdsH" id="7OOySuvF3HR">
-    <ref role="3_znuS" to="ywa7:7OOySuuUDq1" resolve="AsToolResult" />
-    <node concept="3__wT9" id="7OOySuvF3HS" role="3_A6iZ">
-      <node concept="3clFbS" id="7OOySuvF3HT" role="2VODD2">
-        <node concept="2Gpval" id="7OOySuvF50V" role="3cqZAp">
-          <node concept="2GrKxI" id="7OOySuvF50X" role="2Gsz3X">
-            <property role="TrG5h" value="map" />
-          </node>
-          <node concept="2OqwBi" id="7OOySuvF5gI" role="2GsD0m">
-            <node concept="3__QtB" id="7OOySuvF52b" role="2Oq$k0" />
-            <node concept="3Tsc0h" id="7OOySuvF5Ay" role="2OqNvi">
-              <ref role="3TtcxE" to="ywa7:7OOySuuUDq2" resolve="maps" />
-            </node>
-          </node>
-          <node concept="3clFbS" id="7OOySuvF511" role="2LFqv$">
-            <node concept="3AgYrR" id="7OOySuvF5Fw" role="3cqZAp">
-              <node concept="2GrUjf" id="7OOySuvF5FX" role="3Ah4Yx">
-                <ref role="2Gs0qQ" node="7OOySuvF50X" resolve="map" />
-              </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3AM$9J" id="7OOySuvF7K6" role="3cqZAp" />
-      </node>
-    </node>
-  </node>
   <node concept="3_zdsH" id="7OOySuvF7R_">
     <ref role="3_znuS" to="ywa7:7OOySuuUDpX" resolve="InlineMappingPair" />
     <node concept="3__wT9" id="7OOySuvF7RA" role="3_A6iZ">
