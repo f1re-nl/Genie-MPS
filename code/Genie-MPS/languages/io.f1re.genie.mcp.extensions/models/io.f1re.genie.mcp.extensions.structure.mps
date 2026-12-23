@@ -38,7 +38,6 @@
       </concept>
       <concept id="1071489288298" name="jetbrains.mps.lang.structure.structure.LinkDeclaration" flags="ig" index="1TJgyj">
         <property id="1071599776563" name="role" index="20kJfa" />
-        <property id="1071599893252" name="sourceCardinality" index="20lbJX" />
         <property id="1071599937831" name="metaClass" index="20lmBu" />
         <property id="241647608299431140" name="linkId" index="IQ2ns" />
         <reference id="1071599976176" name="target" index="20lvS9" />
@@ -133,20 +132,6 @@
       <property role="20lmBu" value="fLJjDmT/aggregation" />
       <property role="20kJfa" value="obj" />
       <ref role="20lvS9" to="tpee:fz3vP1J" resolve="Expression" />
-    </node>
-  </node>
-  <node concept="1TIwiD" id="7OOySuuUDq1">
-    <property role="EcuMT" value="9021989368132966017" />
-    <property role="TrG5h" value="AsToolResult" />
-    <property role="34LRSv" value="asToolResult" />
-    <property role="R4oN_" value="return a list of data mappings as tool result" />
-    <ref role="1TJDcQ" to="tpee:fzcpWvY" resolve="ReturnStatement" />
-    <node concept="1TJgyj" id="7OOySuuUDq2" role="1TKVEi">
-      <property role="IQ2ns" value="9021989368132966018" />
-      <property role="20lmBu" value="fLJjDmT/aggregation" />
-      <property role="20kJfa" value="maps" />
-      <property role="20lbJX" value="fLJekj5/_0__n" />
-      <ref role="20lvS9" node="7OOySuv_KDF" resolve="JsonValueInput" />
     </node>
   </node>
   <node concept="1TIwiD" id="7OOySuv_KDF">

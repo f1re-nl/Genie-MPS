@@ -30,16 +30,16 @@ You need JetBrains MPS 2025.2.1 (other MPS versions have their own branches and 
 **1. Add these dependencies to your build project**, and have the build unpack both zips into a folder of your
 choice, for example `build/genie`:
 
-| Dependency | Type | Maven repository |
-| --- | --- | --- |
-| `io.f1re.genie:genie-mps:2025.2.1.1` | `zip` | `https://maven.pkg.github.com/f1re-nl/Genie-MPS` |
-| `io.f1re.ai.mps:mcp-server:2025.2.1.5` | `zip` | `https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port` |
+| Dependency                                  | Type | Maven repository |
+|---------------------------------------------| --- | --- |
+| `io.f1re.genie:genie-mps:2025.2.1.1`        | `zip` | `https://maven.pkg.github.com/f1re-nl/Genie-MPS` |
+| `io.f1re.ai.mps:f1re-mcp-server:2025.2.1.6` | `zip` | `https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port` |
 
 Both repositories need a [GitHub token](#github-packages-token), even though the packages are public.
 
 **2. Add these unpacked folders to your MPS project as project libraries:**
 
-- `MpsMcpBackport`
+- `F1reMcpServer`
 - `GenieMps`
 
 That's it. Reopen the project, and the MCP server listens on `127.0.0.1:6395`. Close MPS whenever your build
@@ -55,7 +55,7 @@ unpacked the zips somewhere other than `build/genie`:
   "mcpServers": {
     "genie-mps": {
       "command": "node",
-      "args": ["build/genie/MpsMcpBackport/scripts/mcp-bridge.js"]
+      "args": ["build/genie/F1reMcpServer/scripts/mcp-bridge.js"]
     }
   }
 }
@@ -78,7 +78,7 @@ On Windows use `gradlew.bat copyPlugin`.
 The build downloads MPS and MPS-MCP-Port into `build/`, generates and compiles the MPS project in
 `code/Genie-MPS`, and writes the plugin to `build/artifacts/genie-mps.zip`.
 
-**Close MPS before running Gradle.** The build replaces `build/dependencies/MpsMcpBackport`, the MPS-MCP-Port
+**Close MPS before running Gradle.** The build replaces `build/dependencies/F1reMcpServer`, the MPS-MCP-Port
 library the open project uses, which breaks the running MCP server.
 
 ### GitHub Packages token
@@ -102,15 +102,11 @@ Without the token, the download fails with a 401 error.
 ./gradlew check
 ```
 
-This builds the plugin and runs the MPS tests (`io.f1re.genie.agent.tests` and `io.f1re.genie.mcp.validation`)
-in a headless MPS.
+This builds the plugin and runs the MPS tests (`io.f1re.genie.agent.tests`) in a headless MPS.
 
 JUnit reports are written to `code/Genie-MPS/build/tmp/genieMpsPlugins/TEST-*.xml`.
 Test modules are listed in the `genieTests` section of the `genieMpsPlugins` build project
 (`io.f1re.genie.build`); add new test modules there.
-
-`io.f1re.genie.mcp.validation.helper` is an empty solution on purpose: the headless test run needs it, so
-don't delete it.
 
 ## Releasing
 
@@ -122,7 +118,7 @@ with the branch's `mpsVersion`, and every release needs a new tag.
 ## Developing Genie in MPS
 
 Open `code/Genie-MPS` in MPS 2025.2.1 after running `./gradlew resolveMcpServer` (or any build): the project
-library `MpsMcpBackport` points at `build/dependencies/MpsMcpBackport`.
+library `F1reMcpServer` points at `build/dependencies/F1reMcpServer`.
 
 | Module | Purpose |
 | --- | --- |
