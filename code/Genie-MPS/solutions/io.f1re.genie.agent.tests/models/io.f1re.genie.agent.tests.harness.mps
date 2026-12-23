@@ -3,7 +3,7 @@
   <persistence version="9" />
   <languages>
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
-    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />
   </languages>
@@ -177,16 +177,10 @@
       </concept>
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
-      <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
-      </concept>
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
-      </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
@@ -196,15 +190,68 @@
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
     </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
+      </concept>
+    </language>
   </registry>
   <node concept="312cEu" id="1ObYLEoJ1bi">
     <property role="TrG5h" value="ToolHarness" />
     <property role="1EXbeo" value="true" />
     <node concept="3Tm1VV" id="1ObYLEoJ1bj" role="1B3o_S" />
     <node concept="3UR2Jj" id="1ObYLEoJ1fD" role="lGtFl">
-      <node concept="TZ5HA" id="1ObYLEoJ1fN" role="TZ5H$">
-        <node concept="1dT_AC" id="1ObYLEoJ1fO" role="1dT_Ay">
-          <property role="1dT_AB" value="Calls generated agent tools and resources the way the MCP server does, without a running server." />
+      <node concept="1PaTwC" id="2JQo$z$Rw0E" role="1Vez_I">
+        <node concept="3oM_SD" id="2JQo$z$Rw0F" role="1PaTwD">
+          <property role="3oM_SC" value="Calls" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0G" role="1PaTwD">
+          <property role="3oM_SC" value="generated" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0H" role="1PaTwD">
+          <property role="3oM_SC" value="agent" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0I" role="1PaTwD">
+          <property role="3oM_SC" value="tools" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0J" role="1PaTwD">
+          <property role="3oM_SC" value="and" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0K" role="1PaTwD">
+          <property role="3oM_SC" value="resources" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0L" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0M" role="1PaTwD">
+          <property role="3oM_SC" value="way" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0N" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0O" role="1PaTwD">
+          <property role="3oM_SC" value="MCP" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0P" role="1PaTwD">
+          <property role="3oM_SC" value="server" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0Q" role="1PaTwD">
+          <property role="3oM_SC" value="does," />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0R" role="1PaTwD">
+          <property role="3oM_SC" value="without" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0S" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0T" role="1PaTwD">
+          <property role="3oM_SC" value="running" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0U" role="1PaTwD">
+          <property role="3oM_SC" value="server." />
         </node>
       </node>
     </node>

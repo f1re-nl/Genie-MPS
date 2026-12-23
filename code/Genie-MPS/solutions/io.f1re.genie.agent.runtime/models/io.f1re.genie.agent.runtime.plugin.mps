@@ -5,7 +5,7 @@
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
-    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="2" />
+    <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />
     <use id="28f9e497-3b42-4291-aeba-0a1039153ab1" name="jetbrains.mps.lang.plugin" version="6" />
     <use id="ef7bf5ac-d06c-4342-b11d-e42104eb9343" name="jetbrains.mps.lang.plugin.standalone" version="0" />
     <use id="8ece8049-94db-40c8-adfd-01fc74cac57d" name="io.f1re.genie.mcp.json" version="0" />
@@ -258,17 +258,11 @@
       </concept>
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
-      <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
-      </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
-      </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="7453996997717780434" name="jetbrains.mps.lang.smodel.structure.Node_GetSConceptOperation" flags="nn" index="2yIwOk" />
@@ -1994,24 +1988,195 @@
     <property role="1EXbeo" value="true" />
     <node concept="3Tm1VV" id="yCKl8AqSYF" role="1B3o_S" />
     <node concept="3UR2Jj" id="yCKl8AqSZf" role="lGtFl">
-      <node concept="TZ5HA" id="yCKl8AqSZk" role="TZ5H$">
-        <node concept="1dT_AC" id="yCKl8AqSZl" role="1dT_Ay">
-          <property role="1dT_AB" value="Runs JSON Schema work with networknt's class loader as the thread context class loader." />
+      <node concept="1PaTwC" id="2JQo$z$RvZ8" role="1Vez_I">
+        <node concept="3oM_SD" id="2JQo$z$RvZ9" role="1PaTwD">
+          <property role="3oM_SC" value="Runs" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZa" role="1PaTwD">
+          <property role="3oM_SC" value="JSON" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZb" role="1PaTwD">
+          <property role="3oM_SC" value="Schema" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZc" role="1PaTwD">
+          <property role="3oM_SC" value="work" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZd" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZe" role="1PaTwD">
+          <property role="3oM_SC" value="networknt's" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZf" role="1PaTwD">
+          <property role="3oM_SC" value="class" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZg" role="1PaTwD">
+          <property role="3oM_SC" value="loader" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZh" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZi" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZj" role="1PaTwD">
+          <property role="3oM_SC" value="thread" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZk" role="1PaTwD">
+          <property role="3oM_SC" value="context" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZl" role="1PaTwD">
+          <property role="3oM_SC" value="class" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZm" role="1PaTwD">
+          <property role="3oM_SC" value="loader." />
         </node>
       </node>
-      <node concept="TZ5HA" id="yCKl8AqSZm" role="TZ5H$">
-        <node concept="1dT_AC" id="yCKl8AqSZn" role="1dT_Ay">
-          <property role="1dT_AB" value="networknt reads the JSON Schema meta-schemas bundled in its jar (for example draft/2020-12/schema) through" />
+      <node concept="1PaTwC" id="2JQo$z$RvZn" role="1Vez_I">
+        <node concept="3oM_SD" id="2JQo$z$RvZo" role="1PaTwD">
+          <property role="3oM_SC" value="networknt" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZp" role="1PaTwD">
+          <property role="3oM_SC" value="reads" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZq" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZr" role="1PaTwD">
+          <property role="3oM_SC" value="JSON" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZs" role="1PaTwD">
+          <property role="3oM_SC" value="Schema" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZt" role="1PaTwD">
+          <property role="3oM_SC" value="meta-schemas" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZu" role="1PaTwD">
+          <property role="3oM_SC" value="bundled" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZv" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZw" role="1PaTwD">
+          <property role="3oM_SC" value="its" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZx" role="1PaTwD">
+          <property role="3oM_SC" value="jar" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZy" role="1PaTwD">
+          <property role="3oM_SC" value="(for" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZz" role="1PaTwD">
+          <property role="3oM_SC" value="example" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZ$" role="1PaTwD">
+          <property role="3oM_SC" value="draft/2020-12/schema)" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZ_" role="1PaTwD">
+          <property role="3oM_SC" value="through" />
         </node>
       </node>
-      <node concept="TZ5HA" id="yCKl8AqSZo" role="TZ5H$">
-        <node concept="1dT_AC" id="yCKl8AqSZp" role="1dT_Ay">
-          <property role="1dT_AB" value="the context class loader. The context class loader of MPS threads cannot see the jars of the stubs module, so" />
+      <node concept="1PaTwC" id="2JQo$z$RvZA" role="1Vez_I">
+        <node concept="3oM_SD" id="2JQo$z$RvZB" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZC" role="1PaTwD">
+          <property role="3oM_SC" value="context" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZD" role="1PaTwD">
+          <property role="3oM_SC" value="class" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZE" role="1PaTwD">
+          <property role="3oM_SC" value="loader." />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZF" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZG" role="1PaTwD">
+          <property role="3oM_SC" value="context" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZH" role="1PaTwD">
+          <property role="3oM_SC" value="class" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZI" role="1PaTwD">
+          <property role="3oM_SC" value="loader" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZJ" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZK" role="1PaTwD">
+          <property role="3oM_SC" value="MPS" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZL" role="1PaTwD">
+          <property role="3oM_SC" value="threads" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZM" role="1PaTwD">
+          <property role="3oM_SC" value="cannot" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZN" role="1PaTwD">
+          <property role="3oM_SC" value="see" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZO" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZP" role="1PaTwD">
+          <property role="3oM_SC" value="jars" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZQ" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZR" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZS" role="1PaTwD">
+          <property role="3oM_SC" value="stubs" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZT" role="1PaTwD">
+          <property role="3oM_SC" value="module," />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZU" role="1PaTwD">
+          <property role="3oM_SC" value="so" />
         </node>
       </node>
-      <node concept="TZ5HA" id="yCKl8AqSZq" role="TZ5H$">
-        <node concept="1dT_AC" id="yCKl8AqSZr" role="1dT_Ay">
-          <property role="1dT_AB" value="creating a DefaultJsonSchemaValidator there fails with &quot;Failed to load json schema from https://json-schema.org/...&quot;." />
+      <node concept="1PaTwC" id="2JQo$z$RvZV" role="1Vez_I">
+        <node concept="3oM_SD" id="2JQo$z$RvZW" role="1PaTwD">
+          <property role="3oM_SC" value="creating" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZX" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZY" role="1PaTwD">
+          <property role="3oM_SC" value="DefaultJsonSchemaValidator" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$RvZZ" role="1PaTwD">
+          <property role="3oM_SC" value="there" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw00" role="1PaTwD">
+          <property role="3oM_SC" value="fails" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw01" role="1PaTwD">
+          <property role="3oM_SC" value="with" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw02" role="1PaTwD">
+          <property role="3oM_SC" value="&quot;Failed" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw03" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw04" role="1PaTwD">
+          <property role="3oM_SC" value="load" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw05" role="1PaTwD">
+          <property role="3oM_SC" value="json" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw06" role="1PaTwD">
+          <property role="3oM_SC" value="schema" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw07" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw08" role="1PaTwD">
+          <property role="3oM_SC" value="https://json-schema.org/...&quot;." />
         </node>
       </node>
     </node>
@@ -2116,9 +2281,57 @@
     <property role="1EXbeo" value="true" />
     <node concept="3Tm1VV" id="yCKl8Awvml" role="1B3o_S" />
     <node concept="3UR2Jj" id="yCKl8Awvnm" role="lGtFl">
-      <node concept="TZ5HA" id="yCKl8Awvnt" role="TZ5H$">
-        <node concept="1dT_AC" id="yCKl8Awvnu" role="1dT_Ay">
-          <property role="1dT_AB" value="Reads tool arguments from the JSON values in a tool call. A missing optional argument is null." />
+      <node concept="1PaTwC" id="2JQo$z$Rw09" role="1Vez_I">
+        <node concept="3oM_SD" id="2JQo$z$Rw0a" role="1PaTwD">
+          <property role="3oM_SC" value="Reads" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0b" role="1PaTwD">
+          <property role="3oM_SC" value="tool" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0c" role="1PaTwD">
+          <property role="3oM_SC" value="arguments" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0d" role="1PaTwD">
+          <property role="3oM_SC" value="from" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0e" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0f" role="1PaTwD">
+          <property role="3oM_SC" value="JSON" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0g" role="1PaTwD">
+          <property role="3oM_SC" value="values" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0h" role="1PaTwD">
+          <property role="3oM_SC" value="in" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0i" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0j" role="1PaTwD">
+          <property role="3oM_SC" value="tool" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0k" role="1PaTwD">
+          <property role="3oM_SC" value="call." />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0l" role="1PaTwD">
+          <property role="3oM_SC" value="A" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0m" role="1PaTwD">
+          <property role="3oM_SC" value="missing" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0n" role="1PaTwD">
+          <property role="3oM_SC" value="optional" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0o" role="1PaTwD">
+          <property role="3oM_SC" value="argument" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0p" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="2JQo$z$Rw0q" role="1PaTwD">
+          <property role="3oM_SC" value="null." />
         </node>
       </node>
     </node>
@@ -2174,9 +2387,48 @@
         <ref role="3uigEE" to="wyt6:~Integer" resolve="Integer" />
       </node>
       <node concept="P$JXv" id="yCKl8AwvmH" role="lGtFl">
-        <node concept="TZ5HA" id="yCKl8Awvnv" role="TZ5H$">
-          <node concept="1dT_AC" id="yCKl8Awvnw" role="1dT_Ay">
-            <property role="1dT_AB" value="JSON numbers arrive as Integer, Long or Double depending on their size and form." />
+        <node concept="1PaTwC" id="2JQo$z$Rw0r" role="1Vez_I">
+          <node concept="3oM_SD" id="2JQo$z$Rw0s" role="1PaTwD">
+            <property role="3oM_SC" value="JSON" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0t" role="1PaTwD">
+            <property role="3oM_SC" value="numbers" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0u" role="1PaTwD">
+            <property role="3oM_SC" value="arrive" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0v" role="1PaTwD">
+            <property role="3oM_SC" value="as" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0w" role="1PaTwD">
+            <property role="3oM_SC" value="Integer," />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0x" role="1PaTwD">
+            <property role="3oM_SC" value="Long" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0y" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0z" role="1PaTwD">
+            <property role="3oM_SC" value="Double" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0$" role="1PaTwD">
+            <property role="3oM_SC" value="depending" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0_" role="1PaTwD">
+            <property role="3oM_SC" value="on" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0A" role="1PaTwD">
+            <property role="3oM_SC" value="their" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0B" role="1PaTwD">
+            <property role="3oM_SC" value="size" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0C" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="2JQo$z$Rw0D" role="1PaTwD">
+            <property role="3oM_SC" value="form." />
           </node>
         </node>
       </node>
