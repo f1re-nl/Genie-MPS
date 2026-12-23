@@ -11,23 +11,23 @@ it directly over stdio — `socat` bridges the gap.
 
 | Entry | Command | Use |
 | --- | --- | --- |
-| `genie-mps-mcp-win` | `node build/dependencies/MpsMcpBackport/scripts/mcp-bridge.js` | Windows, and anywhere `node` is available |
+| `genie-mps-mcp-win` | `node build/dependencies/F1reMcpServer/scripts/mcp-bridge.js` | Windows, and anywhere `node` is available |
 | `genie-mps-mcp-linux` | `socat - TCP:127.0.0.1:6395` | plain relay, no reconnect |
 
 The Node bridge comes from the MPS-MCP-Port plugin zip, not from this repo.
 The Gradle task `resolveMcpServer` downloads that zip and unpacks it into
-`build/dependencies/MpsMcpBackport/`, so the bridge exists only
+`build/dependencies/F1reMcpServer/`, so the bridge exists only
 after a Gradle build has run (`gradle resolveMcpServer`, or any task that
 depends on it, such as `generate` or `assemble`). On a fresh clone, or after a
 clean, run that task before starting Claude Code. Updating the
 `mcpServerVersion` in `build.gradle` updates the bridge with the plugin.
 
 The same folder also provides the MCP Java SDK: Genie's modules depend on the
-backport's `io.f1re.ai.mps.mcp.stubs`, which loads the SDK jars from
-`MpsMcpBackport/mcpLibs/`. There is no separate SDK download.
+server's `io.f1re.ai.mps.mcp.stubs`, which loads the SDK jars from
+`F1reMcpServer/mcpLibs/`. There is no separate SDK download.
 
 Don't run Gradle while MPS is open: `resolveMcpServer` replaces
-`build/dependencies/MpsMcpBackport`, which breaks the running server.
+`build/dependencies/F1reMcpServer`, which breaks the running server.
 
 ### What the bridge does
 
@@ -76,7 +76,7 @@ After changing `.mcp.json` or updating the plugin, reconnect the server once
 
 The rest of this page covers the MCP Inspector with `socat`. The Inspector can
 use the bridge the same way: `npx @modelcontextprotocol/inspector node
-build/dependencies/MpsMcpBackport/scripts/mcp-bridge.js`.
+build/dependencies/F1reMcpServer/scripts/mcp-bridge.js`.
 
 ## 1. Make sure the listener is actually up
 

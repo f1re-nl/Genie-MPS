@@ -49,7 +49,6 @@
     <module reference="8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)" version="0" />
     <module reference="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" version="0" />
     <module reference="efa15875-34f2-441b-8b63-48ada5190388(io.f1re.ai.mps.mcp)" version="0" />
-    <module reference="084dd896-3d63-4629-9cae-60b481df8c84(io.f1re.ai.mps.mcp.ports.ide)" version="0" />
     <module reference="f789fa8c-cc06-48c8-a575-1de373697d60(io.f1re.ai.mps.mcp.stubs)" version="0" />
     <module reference="c3b5a1e2-6f4d-4b8a-9e21-7d0f5a2c8e47(io.f1re.genie.agent.runtime)" version="0" />
     <module reference="d9240d28-a784-48a5-ab3b-69ecc05610cb(io.f1re.genie.mcp.tools)" version="0" />
