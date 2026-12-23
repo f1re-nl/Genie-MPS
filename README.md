@@ -33,7 +33,7 @@ choice, for example `build/genie`:
 | Dependency                                  | Type | Maven repository |
 |---------------------------------------------| --- | --- |
 | `io.f1re.genie:genie-mps:2024.3.2.1`        | `zip` | `https://maven.pkg.github.com/f1re-nl/Genie-MPS` |
-| `io.f1re.ai.mps:f1re-mcp-server:2024.3.2.5` | `zip` | `https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port` |
+| `io.f1re.ai.mps:f1re-mcp-server:2024.3.2.6` | `zip` | `https://maven.pkg.github.com/f1re-nl/MPS-MCP-Port` |
 
 Both repositories need a [GitHub token](#github-packages-token), even though the packages are public.
 
