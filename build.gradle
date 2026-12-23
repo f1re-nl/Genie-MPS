@@ -28,7 +28,7 @@ import java.util.regex.Pattern
 
 ext {
     // MPS-MCP-Port release <mpsVersion>.<n>; only <n> is set here.
-    mcpServerVersion = "${mpsVersion}.5"
+    mcpServerVersion = "${mpsVersion}.6"
     dependenciesDir = layout.buildDirectory.dir('dependencies').get().asFile
     mpsHomeDir = layout.buildDirectory.dir('mps').get().asFile
     artifactsDir = layout.buildDirectory.dir('artifacts').get().asFile
@@ -70,15 +70,15 @@ configurations {
 dependencies {
     mpsDist "com.jetbrains:mps:$mpsVersion"
     jdomForAnt "org.jetbrains.intellij.deps:jdom:2.0.6"
-    mcpServer "io.f1re.ai.mps:mcp-server:$mcpServerVersion@zip"
+    mcpServer "io.f1re.ai.mps:f1re-mcp-server:$mcpServerVersion@zip"
 }
 
 tasks.register('resolveMcpServer', Sync) {
-    description = 'Downloads the MPS-MCP-Port plugin zip and unpacks it as the MpsMcpBackport project library'
+    description = 'Downloads the MPS-MCP-Port plugin zip and unpacks it as the F1reMcpServer project library'
     from { configurations.mcpServer.collect { zipTree(it) } }
-    into "$dependenciesDir/MpsMcpBackport"
-    // The zip has its own MpsMcpBackport/ root; strip it so Sync can own just that folder.
-    eachFile { it.path = it.path.replaceFirst('^MpsMcpBackport/', '') }
+    into "$dependenciesDir/F1reMcpServer"
+    // The zip has its own F1reMcpServer/ root; strip it so Sync can own just that folder.
+    eachFile { it.path = it.path.replaceFirst('^F1reMcpServer/', '') }
     includeEmptyDirs = false
 }
 
