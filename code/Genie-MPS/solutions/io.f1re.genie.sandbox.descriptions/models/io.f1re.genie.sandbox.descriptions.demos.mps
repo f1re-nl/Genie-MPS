@@ -2,7 +2,7 @@
 <model ref="r:854e5e11-4c56-46f9-b5ca-ec300a8f5e83(io.f1re.genie.sandbox.descriptions.demos)">
   <persistence version="9" />
   <languages>
-    <use id="37feacab-bb41-4826-a0c9-f22cda0ee685" name="io.f1re.ai.mps.mcp.descriptions" version="0" />
+    <use id="37feacab-bb41-4826-a0c9-f22cda0ee685" name="io.f1re.genie.mcp.descriptions" version="0" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
   </languages>
   <imports />
@@ -15,8 +15,8 @@
         <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
-    <language id="37feacab-bb41-4826-a0c9-f22cda0ee685" name="io.f1re.ai.mps.mcp.descriptions">
-      <concept id="8390758866632765833" name="io.f1re.ai.mps.mcp.descriptions.structure.AIDescription" flags="ng" index="3tUKsM">
+    <language id="37feacab-bb41-4826-a0c9-f22cda0ee685" name="io.f1re.genie.mcp.descriptions">
+      <concept id="8390758866632765833" name="io.f1re.genie.mcp.descriptions.structure.AIDescription" flags="ng" index="3tUKsM">
         <child id="8390758866632778135" name="elements" index="3tUHsG" />
       </concept>
     </language>

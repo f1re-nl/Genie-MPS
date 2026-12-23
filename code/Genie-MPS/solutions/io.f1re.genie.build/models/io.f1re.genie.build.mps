@@ -228,7 +228,7 @@
     </node>
     <node concept="1l3spV" id="5RzOk$jsX1Y" role="1l3spN">
       <node concept="m$_wl" id="5RzOk$jsX22" role="39821P">
-        <ref role="m_rDy" node="5RzOk$jsX1N" />
+        <ref role="m_rDy" node="5RzOk$jsX1N" resolve="GenieMps" />
         <node concept="pUk6x" id="5RzOk$jsX23" role="pUk7w" />
       </node>
       <node concept="m$_wl" id="7PnnRuUhAap" role="39821P">
@@ -266,13 +266,13 @@
         </node>
       </node>
       <node concept="m$f5U" id="5RzOk$jsX1S" role="m$_yh">
-        <ref role="m$f5T" node="5RzOk$jsX1M" resolve="F1reMCPLanguages" />
+        <ref role="m$f5T" node="5RzOk$jsX1M" resolve="GenieMps" />
       </node>
       <node concept="m$_yC" id="5RzOk$jsX1T" role="m$_yJ">
-        <ref role="m$_y1" to="ffeo:4k71ibbKLe8" />
+        <ref role="m$_y1" to="ffeo:4k71ibbKLe8" resolve="jetbrains.mps.core" />
       </node>
       <node concept="m$_yC" id="4VHrAXHPuFh" role="m$_yJ">
-        <ref role="m$_y1" to="ffeo:5HVSRHdVm9a" />
+        <ref role="m$_y1" to="ffeo:5HVSRHdVm9a" resolve="jetbrains.mps.build" />
       </node>
       <node concept="3_J27D" id="5RzOk$jsX1U" role="m_cZH">
         <node concept="3Mxwew" id="5RzOk$jCwtj" role="3MwsjC">
@@ -284,7 +284,7 @@
         <property role="2iUeEu" value="https://www.f1re.io/" />
       </node>
       <node concept="m$_yC" id="3thDT_RhATd" role="m$_yJ">
-        <ref role="m$_y1" to="ffeo:6WtY9M1bDO_" />
+        <ref role="m$_y1" to="ffeo:6WtY9M1bDO_" resolve="jetbrains.mps.ide.java" />
       </node>
       <node concept="m$_yC" id="5lrJRxFv_Bq" role="m$_yJ">
         <ref role="m$_y1" to="ew7l:5YogS9V9rMJ" />
@@ -1277,7 +1277,7 @@
           </node>
           <node concept="1SiIV0" id="5lrJRxFvBb2" role="3bR37C">
             <node concept="3bR9La" id="5lrJRxFvBb3" role="1SiIV1">
-              <ref role="3bR37D" node="5lrJRxFvAI0" resolve="io.f1re.ai.mps.agent.runtime" />
+              <ref role="3bR37D" node="5lrJRxFvAI0" resolve="io.f1re.genie.agent.runtime" />
             </node>
           </node>
         </node>
@@ -1338,10 +1338,10 @@
           </node>
         </node>
         <node concept="3LEDTy" id="4VHrAXHPA70" role="3LEDUa">
-          <ref role="3LEDTV" node="4VHrAXHPuvd" resolve="io.f1re.ai.mps.mcp.extensions" />
+          <ref role="3LEDTV" node="4VHrAXHPuvd" resolve="io.f1re.genie.mcp.extensions" />
         </node>
         <node concept="3LEDTy" id="4VHrAXHPA71" role="3LEDUa">
-          <ref role="3LEDTV" node="5RzOk$jslpI" resolve="io.f1re.ai.mps.mcp.inlineJson" />
+          <ref role="3LEDTV" node="5RzOk$jslpI" resolve="io.f1re.genie.mcp.json" />
         </node>
         <node concept="3LEDTM" id="4VHrAXHPA72" role="3LEDUa">
           <ref role="3LEDTN" to="ew7l:5RzOk$jslq7" resolve="io.f1re.ai.mps.mcp" />
@@ -1350,22 +1350,22 @@
           <ref role="3LEDTV" to="ffeo:7Kfy9QB6L5O" resolve="jetbrains.mps.lang.extension" />
         </node>
         <node concept="3LEDTM" id="49KTWi2R$sW" role="3LEDUa">
-          <ref role="3LEDTN" node="49KTWi2IklU" resolve="io.f1re.ai.mps.mcp.tools" />
+          <ref role="3LEDTN" node="49KTWi2IklU" resolve="io.f1re.genie.mcp.tools" />
         </node>
         <node concept="3LEDTM" id="5ygayBhV6Eh" role="3LEDUa">
           <ref role="3LEDTN" to="ew7l:1ooV1OtUs2D" resolve="io.f1re.ai.mps.mcp.stubs" />
         </node>
         <node concept="3LEDTy" id="4_zXbKVggF1" role="3LEDUa">
-          <ref role="3LEDTV" node="2gAjEsN1Ai3" resolve="io.f1re.ai.mps.agent" />
+          <ref role="3LEDTV" node="2gAjEsN1Ai3" resolve="io.f1re.genie.agent" />
         </node>
         <node concept="3LEDTy" id="7MNYUJt4LBM" role="3LEDUa">
-          <ref role="3LEDTV" node="1My4MEVeHKl" resolve="io.f1re.ai.mps.agent.control" />
+          <ref role="3LEDTV" node="1My4MEVeHKl" resolve="io.f1re.genie.agent.control" />
         </node>
         <node concept="3LEDTy" id="7MNYUJt4LBN" role="3LEDUa">
-          <ref role="3LEDTV" node="1My4MEVeHL3" resolve="io.f1re.ai.mps.agent.knowledge" />
+          <ref role="3LEDTV" node="1My4MEVeHL3" resolve="io.f1re.genie.agent.knowledge" />
         </node>
         <node concept="3LEDTM" id="5lrJRxFvBba" role="3LEDUa">
-          <ref role="3LEDTN" node="5lrJRxFvAI0" resolve="io.f1re.ai.mps.agent.runtime" />
+          <ref role="3LEDTN" node="5lrJRxFvAI0" resolve="io.f1re.genie.agent.runtime" />
         </node>
       </node>
     </node>

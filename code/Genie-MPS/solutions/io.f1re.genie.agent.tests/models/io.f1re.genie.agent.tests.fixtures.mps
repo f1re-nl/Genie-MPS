@@ -2,11 +2,11 @@
 <model ref="r:dc31d68d-777c-42a9-ad14-77a59f48c191(io.f1re.genie.agent.tests.fixtures)">
   <persistence version="9" />
   <languages>
-    <use id="7756919d-c146-4a73-8af4-93185fdaaace" name="io.f1re.ai.mps.agent.control" version="0" />
+    <use id="7756919d-c146-4a73-8af4-93185fdaaace" name="io.f1re.genie.agent.control" version="0" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
     <use id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage" version="12" />
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
-    <use id="a94762cb-3d59-4b9c-acde-e634c4ac8cca" name="io.f1re.ai.mps.agent.knowledge" version="0" />
+    <use id="a94762cb-3d59-4b9c-acde-e634c4ac8cca" name="io.f1re.genie.agent.knowledge" version="0" />
   </languages>
   <imports>
     <import index="tpee" ref="r:00000000-0000-4000-0000-011c895902ca(jetbrains.mps.baseLanguage.structure)" />
@@ -79,52 +79,52 @@
         <child id="1163668934364" name="ifFalse" index="3K4GZi" />
       </concept>
     </language>
-    <language id="d0bb2012-f085-4b7a-81eb-1da93d10238f" name="io.f1re.ai.mps.agent">
-      <concept id="7348038649819847949" name="io.f1re.ai.mps.agent.structure.AgentAccess" flags="ng" index="bCMsP">
+    <language id="d0bb2012-f085-4b7a-81eb-1da93d10238f" name="io.f1re.genie.agent">
+      <concept id="7348038649819847949" name="io.f1re.genie.agent.structure.AgentAccess" flags="ng" index="bCMsP">
         <property id="6780846256533050732" name="disabled" index="NaJbi" />
         <child id="7348038649819847951" name="description" index="bCMsR" />
       </concept>
     </language>
-    <language id="7756919d-c146-4a73-8af4-93185fdaaace" name="io.f1re.ai.mps.agent.control">
-      <concept id="3785302241196063768" name="io.f1re.ai.mps.agent.control.structure.ControlArgumentReference" flags="ng" index="9sMhd">
+    <language id="7756919d-c146-4a73-8af4-93185fdaaace" name="io.f1re.genie.agent.control">
+      <concept id="3785302241196063768" name="io.f1re.genie.agent.control.structure.ControlArgumentReference" flags="ng" index="9sMhd">
         <reference id="4293543977948921901" name="parameter" index="3aJ7Hi" />
       </concept>
-      <concept id="7348038649819849523" name="io.f1re.ai.mps.agent.control.structure.UsedConcept" flags="ng" index="bCL$b">
+      <concept id="7348038649819849523" name="io.f1re.genie.agent.control.structure.UsedConcept" flags="ng" index="bCL$b">
         <reference id="7348038649819849560" name="concept" index="bCL_w" />
       </concept>
-      <concept id="7348038649819849524" name="io.f1re.ai.mps.agent.control.structure.ControlParameter" flags="ng" index="bCL$c" />
-      <concept id="7348038649819849526" name="io.f1re.ai.mps.agent.control.structure.ConceptChoiceType" flags="ng" index="bCL$e" />
-      <concept id="7348038649819849519" name="io.f1re.ai.mps.agent.control.structure.AgentControl" flags="ng" index="bCL$n">
+      <concept id="7348038649819849524" name="io.f1re.genie.agent.control.structure.ControlParameter" flags="ng" index="bCL$c" />
+      <concept id="7348038649819849526" name="io.f1re.genie.agent.control.structure.ConceptChoiceType" flags="ng" index="bCL$e" />
+      <concept id="7348038649819849519" name="io.f1re.genie.agent.control.structure.AgentControl" flags="ng" index="bCL$n">
         <child id="7348038649819849553" name="uses" index="bCL_D" />
         <child id="7348038649819849554" name="input" index="bCL_E" />
         <child id="7348038649819849555" name="body" index="bCL_F" />
         <child id="8985802397096276805" name="access" index="2wtgzI" />
         <child id="623961106954598705" name="output" index="H6fxz" />
       </concept>
-      <concept id="8985802397096274559" name="io.f1re.ai.mps.agent.control.structure.ReadWriteAccessMode" flags="ng" index="2wth7k" />
-      <concept id="8985802397096274558" name="io.f1re.ai.mps.agent.control.structure.ReadAccessMode" flags="ng" index="2wth7l" />
-      <concept id="8004565662202445315" name="io.f1re.ai.mps.agent.control.structure.IAgentParameter" flags="ngI" index="zM50c">
+      <concept id="8985802397096274559" name="io.f1re.genie.agent.control.structure.ReadWriteAccessMode" flags="ng" index="2wth7k" />
+      <concept id="8985802397096274558" name="io.f1re.genie.agent.control.structure.ReadAccessMode" flags="ng" index="2wth7l" />
+      <concept id="8004565662202445315" name="io.f1re.genie.agent.control.structure.IAgentParameter" flags="ngI" index="zM50c">
         <property id="8004565662202445318" name="required" index="zM509" />
         <child id="8004565662202446026" name="type" index="zM2V5" />
         <child id="7956157132774234508" name="description" index="1imMHe" />
       </concept>
-      <concept id="8004565662202524750" name="io.f1re.ai.mps.agent.control.structure.NodeRefAgentParameterType" flags="ng" index="zMLD1">
+      <concept id="8004565662202524750" name="io.f1re.genie.agent.control.structure.NodeRefAgentParameterType" flags="ng" index="zMLD1">
         <property id="623961106959599139" name="pointer" index="Hl4tL" />
         <reference id="8004565662202524751" name="node" index="zMLD0" />
       </concept>
-      <concept id="8004565662202502748" name="io.f1re.ai.mps.agent.control.structure.ListAgentParameterType" flags="ng" index="zMR1j">
+      <concept id="8004565662202502748" name="io.f1re.genie.agent.control.structure.ListAgentParameterType" flags="ng" index="zMR1j">
         <child id="8004565662202502749" name="type" index="zMR1i" />
       </concept>
-      <concept id="8004565662202715966" name="io.f1re.ai.mps.agent.control.structure.BaseLanguageImplementation" flags="ng" index="zX34L">
+      <concept id="8004565662202715966" name="io.f1re.genie.agent.control.structure.BaseLanguageImplementation" flags="ng" index="zX34L">
         <child id="1068580123135" name="body" index="3clF47" />
       </concept>
-      <concept id="8004565662202799656" name="io.f1re.ai.mps.agent.control.structure.IntegerAgentParameterType" flags="ng" index="zXGwB" />
-      <concept id="8004565662202799655" name="io.f1re.ai.mps.agent.control.structure.BooleanAgentParameterType" flags="ng" index="zXGwC" />
-      <concept id="8004565662202791433" name="io.f1re.ai.mps.agent.control.structure.StringAgentParameterType" flags="ng" index="zXIw6" />
-      <concept id="623961106954598744" name="io.f1re.ai.mps.agent.control.structure.ControlOutputExpression" flags="ng" index="H6fwa">
+      <concept id="8004565662202799656" name="io.f1re.genie.agent.control.structure.IntegerAgentParameterType" flags="ng" index="zXGwB" />
+      <concept id="8004565662202799655" name="io.f1re.genie.agent.control.structure.BooleanAgentParameterType" flags="ng" index="zXGwC" />
+      <concept id="8004565662202791433" name="io.f1re.genie.agent.control.structure.StringAgentParameterType" flags="ng" index="zXIw6" />
+      <concept id="623961106954598744" name="io.f1re.genie.agent.control.structure.ControlOutputExpression" flags="ng" index="H6fwa">
         <child id="623961106954598746" name="values" index="H6fw8" />
       </concept>
-      <concept id="623961106954598745" name="io.f1re.ai.mps.agent.control.structure.ControlOutputValue" flags="ng" index="H6fwb">
+      <concept id="623961106954598745" name="io.f1re.genie.agent.control.structure.ControlOutputValue" flags="ng" index="H6fwb">
         <reference id="623961106954598748" name="parameter" index="H6fwe" />
         <child id="623961106954598747" name="value" index="H6fw9" />
       </concept>
@@ -150,8 +150,8 @@
         <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
-    <language id="a94762cb-3d59-4b9c-acde-e634c4ac8cca" name="io.f1re.ai.mps.agent.knowledge">
-      <concept id="8985802397095064237" name="io.f1re.ai.mps.agent.knowledge.structure.AgentConceptKnowledge" flags="ng" index="2w1S$6">
+    <language id="a94762cb-3d59-4b9c-acde-e634c4ac8cca" name="io.f1re.genie.agent.knowledge">
+      <concept id="8985802397095064237" name="io.f1re.genie.agent.knowledge.structure.AgentConceptKnowledge" flags="ng" index="2w1S$6">
         <property id="7348038649819946132" name="examples" index="bCEqG" />
         <property id="7348038649819946133" name="hierarchy" index="bCEqH" />
         <reference id="6780846256532983458" name="concept" index="Ndu$s" />

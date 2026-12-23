@@ -11,7 +11,7 @@
     </facet>
   </facets>
   <languageVersions>
-    <language slang="l:37feacab-bb41-4826-a0c9-f22cda0ee685:io.f1re.ai.mps.mcp.descriptions" version="0" />
+    <language slang="l:37feacab-bb41-4826-a0c9-f22cda0ee685:io.f1re.genie.mcp.descriptions" version="0" />
     <language slang="l:ceab5195-25ea-4f22-9b92-103b95ca8c0c:jetbrains.mps.lang.core" version="2" />
     <language slang="l:c7fb639f-be78-4307-89b0-b5959c3fa8c8:jetbrains.mps.lang.text" version="0" />
   </languageVersions>

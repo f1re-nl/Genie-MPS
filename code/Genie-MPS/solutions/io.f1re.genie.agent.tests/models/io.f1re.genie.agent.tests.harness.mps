@@ -413,8 +413,8 @@
               <ref role="3uigEE" to="3z9b:~JsonSchemaValidator$ValidationResponse" resolve="JsonSchemaValidator.ValidationResponse" />
             </node>
             <node concept="2YIFZM" id="yCKl8ArcLG" role="33vP2m">
-              <ref role="1Pybhc" to="rree:yCKl8AqSYE" />
-              <ref role="37wK5l" to="rree:yCKl8AqSYK" />
+              <ref role="1Pybhc" to="rree:yCKl8AqSYE" resolve="JsonSchemaSupport" />
+              <ref role="37wK5l" to="rree:yCKl8AqSYK" resolve="withSchemaClassLoader" />
               <node concept="1bVj0M" id="yCKl8ArcLH" role="37wK5m">
                 <node concept="3clFbS" id="yCKl8ArcLI" role="1bW5cS">
                   <node concept="3clFbF" id="yCKl8ArcLJ" role="3cqZAp">

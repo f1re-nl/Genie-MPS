@@ -347,7 +347,7 @@
                 <node concept="2OqwBi" id="5FSqsnjHoLI" role="2Oq$k0">
                   <node concept="2OqwBi" id="5FSqsnjHoLL" role="2Oq$k0">
                     <node concept="2YIFZM" id="5FSqsnjHoLO" role="2Oq$k0">
-                      <ref role="1Pybhc" to="ohr7:~McpSchema$Resource" resolve="Resource" />
+                      <ref role="1Pybhc" to="ohr7:~McpSchema$Resource" resolve="McpSchema.Resource" />
                       <ref role="37wK5l" to="ohr7:~McpSchema$Resource.builder(java.lang.String,java.lang.String)" resolve="builder" />
                       <node concept="37vLTw" id="5FSqsnjHoLP" role="37wK5m">
                         <ref role="3cqZAo" node="1My4MEV1PQf" resolve="uri" />
@@ -451,7 +451,7 @@
                   <node concept="3clFbF" id="1My4MEV1PTk" role="3cqZAp">
                     <node concept="2OqwBi" id="5FSqsnjHoSv" role="3clFbG">
                       <node concept="2YIFZM" id="5FSqsnjHoSy" role="2Oq$k0">
-                        <ref role="1Pybhc" to="ohr7:~McpSchema$ReadResourceResult" resolve="ReadResourceResult" />
+                        <ref role="1Pybhc" to="ohr7:~McpSchema$ReadResourceResult" resolve="McpSchema.ReadResourceResult" />
                         <ref role="37wK5l" to="ohr7:~McpSchema$ReadResourceResult.builder(java.util.List)" resolve="builder" />
                         <node concept="2YIFZM" id="5FSqsnjHoSz" role="37wK5m">
                           <ref role="1Pybhc" to="33ny:~Collections" resolve="Collections" />
@@ -459,7 +459,7 @@
                           <node concept="2OqwBi" id="5FSqsnjHoS$" role="37wK5m">
                             <node concept="2OqwBi" id="5FSqsnjHoSB" role="2Oq$k0">
                               <node concept="2YIFZM" id="5FSqsnjHoSE" role="2Oq$k0">
-                                <ref role="1Pybhc" to="ohr7:~McpSchema$TextResourceContents" resolve="TextResourceContents" />
+                                <ref role="1Pybhc" to="ohr7:~McpSchema$TextResourceContents" resolve="McpSchema.TextResourceContents" />
                                 <ref role="37wK5l" to="ohr7:~McpSchema$TextResourceContents.builder(java.lang.String,java.lang.String)" resolve="builder" />
                                 <node concept="37vLTw" id="5FSqsnjHoSF" role="37wK5m">
                                   <ref role="3cqZAo" node="1My4MEV1PQf" resolve="uri" />
@@ -480,7 +480,7 @@
                             </node>
                           </node>
                           <node concept="3uibUv" id="5FSqsnjHoSK" role="3PaCim">
-                            <ref role="3uigEE" to="ohr7:~McpSchema$ResourceContents" resolve="ResourceContents" />
+                            <ref role="3uigEE" to="ohr7:~McpSchema$ResourceContents" resolve="McpSchema.ResourceContents" />
                           </node>
                         </node>
                       </node>

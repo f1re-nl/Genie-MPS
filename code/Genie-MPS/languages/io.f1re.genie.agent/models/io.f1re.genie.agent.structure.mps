@@ -63,7 +63,7 @@
     <property role="R4oN_" value="LLM access to the nodes of one concept" />
     <property role="R5$K7" value="true" />
     <property role="19KtqR" value="true" />
-    <ref role="1TJDcQ" to="tpck:gw2VY9q" />
+    <ref role="1TJDcQ" to="tpck:gw2VY9q" resolve="BaseConcept" />
     <node concept="1TJgyj" id="6nTuzxIm_Of" role="1TKVEi">
       <property role="IQ2ns" value="7348038649819847951" />
       <property role="20kJfa" value="description" />
