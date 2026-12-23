@@ -3,11 +3,11 @@
   <component name="ProjectLibraryManager">
     <option name="libraries">
       <map>
-        <entry key="MpsMcpBackport">
+        <entry key="F1reMcpServer">
           <value>
             <Library>
-              <option name="name" value="MpsMcpBackport" />
-              <option name="path" value="$PROJECT_DIR$/../../build/dependencies/MpsMcpBackport" />
+              <option name="name" value="F1reMcpServer" />
+              <option name="path" value="$PROJECT_DIR$/../../build/dependencies/F1reMcpServer" />
             </Library>
           </value>
         </entry>

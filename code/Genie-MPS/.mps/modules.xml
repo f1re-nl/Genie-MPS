@@ -14,8 +14,6 @@
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.agent.tests/io.f1re.genie.agent.tests.msd" folder="tests" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.build/io.f1re.genie.build.msd" folder="build" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.mcp.tools/io.f1re.genie.mcp.tools.msd" folder="mcp" />
-      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.mcp.validation.helper/io.f1re.genie.mcp.validation.helper.msd" folder="mcp.validation" />
-      <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.mcp.validation/io.f1re.genie.mcp.validation.msd" folder="mcp.validation" />
       <modulePath path="$PROJECT_DIR$/solutions/io.f1re.genie.sandbox.descriptions/io.f1re.genie.sandbox.descriptions.msd" folder="sandbox" />
     </projectModules>
   </component>

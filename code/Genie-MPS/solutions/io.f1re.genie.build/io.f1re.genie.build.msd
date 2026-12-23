@@ -12,7 +12,7 @@
   </facets>
   <dependencies>
     <dependency reexport="false">422c2909-59d6-41a9-b318-40e6256b250f(jetbrains.mps.ide.build)</dependency>
-    <dependency reexport="false">700024a3-c3be-4d70-8b99-ee5aaf9e5cc2(io.f1re.ai.mps.build)</dependency>
+    <dependency reexport="false">a70b233b-7849-44df-ab0c-f4f970c9285d(io.f1re.ai.mps.mcp.build)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:798100da-4f0a-421a-b991-71f8c50ce5d2:jetbrains.mps.build" version="0" />
@@ -21,7 +21,7 @@
     <language slang="l:ceab5195-25ea-4f22-9b92-103b95ca8c0c:jetbrains.mps.lang.core" version="2" />
   </languageVersions>
   <dependencyVersions>
-    <module reference="700024a3-c3be-4d70-8b99-ee5aaf9e5cc2(io.f1re.ai.mps.build)" version="0" />
+    <module reference="a70b233b-7849-44df-ab0c-f4f970c9285d(io.f1re.ai.mps.mcp.build)" version="0" />
     <module reference="3d3c85ca-e2d3-45eb-9950-27453320ffce(io.f1re.genie.build)" version="0" />
     <module reference="422c2909-59d6-41a9-b318-40e6256b250f(jetbrains.mps.ide.build)" version="0" />
   </dependencyVersions>
