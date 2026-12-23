@@ -17,7 +17,7 @@ download MPS-MCP-Port, and you must close MPS before running Gradle.
 
 ## Making a change
 
-1. Fork the repository and create a branch from the branch for your MPS version (for example `2025.1`).
+1. Fork the repository and create a branch from the branch for your MPS version (for example `2025.2`).
 2. Add your changes. New modules follow the naming and folder layout of the existing `io.f1re.genie.*`
    modules in `code/Genie-MPS`.
 3. Add or update tests in `io.f1re.genie.agent.tests`.
